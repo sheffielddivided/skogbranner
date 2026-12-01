@@ -25914,10 +25914,10 @@
    "period": "2023",
    "top_n": 10,
    "n_entities": 65,
-   "denominator": 8466.4,
+   "denominator": 8466.34,
    "denominator_kind": "country_sum",
-   "top_value": 7717.59,
-   "share": 0.911555,
+   "top_value": 7717.53,
+   "share": 0.911554,
    "share_pct": 91.2,
    "entities": [
     {
@@ -25948,7 +25948,7 @@
     {
      "entity": "PRT",
      "entity_name": "Portugal",
-     "value": 368.55
+     "value": 368.49
     },
     {
      "entity": "TUR",
@@ -26050,16 +26050,16 @@
    "period": "2025",
    "top_n": 10,
    "n_entities": 65,
-   "denominator": 21034.77,
+   "denominator": 21034.72,
    "denominator_kind": "country_sum",
-   "top_value": 18343.42,
+   "top_value": 18343.37,
    "share": 0.872052,
    "share_pct": 87.2,
    "entities": [
     {
      "entity": "UKR",
      "entity_name": "Ukraina",
-     "value": 6007.59
+     "value": 6007.54
     },
     {
      "entity": "ESP",
@@ -50527,7 +50527,7 @@
    "incomplete_years": [
     2026
    ],
-   "n_weeks": 767
+   "n_weeks": 775
   },
   "coverage.gwis_weekly_burned_area.ASI": {
    "series_id": "gwis_weekly_burned_area",
@@ -50562,7 +50562,7 @@
    "incomplete_years": [
     2026
    ],
-   "n_weeks": 767
+   "n_weeks": 775
   },
   "coverage.gwis_weekly_burned_area.EUR": {
    "series_id": "gwis_weekly_burned_area",
@@ -50597,7 +50597,7 @@
    "incomplete_years": [
     2026
    ],
-   "n_weeks": 767
+   "n_weeks": 775
   },
   "coverage.gwis_weekly_burned_area.NAC": {
    "series_id": "gwis_weekly_burned_area",
@@ -50632,7 +50632,7 @@
    "incomplete_years": [
     2026
    ],
-   "n_weeks": 767
+   "n_weeks": 775
   },
   "coverage.gwis_weekly_burned_area.OCE": {
    "series_id": "gwis_weekly_burned_area",
@@ -50667,7 +50667,7 @@
    "incomplete_years": [
     2026
    ],
-   "n_weeks": 767
+   "n_weeks": 775
   },
   "coverage.gwis_weekly_burned_area.SAM": {
    "series_id": "gwis_weekly_burned_area",
@@ -50702,7 +50702,7 @@
    "incomplete_years": [
     2026
    ],
-   "n_weeks": 767
+   "n_weeks": 775
   },
   "coverage.gwis_weekly_burned_area.WLD": {
    "series_id": "gwis_weekly_burned_area",
@@ -50737,7 +50737,7 @@
    "incomplete_years": [
     2026
    ],
-   "n_weeks": 767
+   "n_weeks": 775
   },
   "coverage.nbac_annual_burned_area.CAN": {
    "series_id": "nbac_annual_burned_area",
@@ -66934,7 +66934,7 @@
    "level": "country",
    "kind": "rank",
    "period": "2025",
-   "value": 6007.59,
+   "value": 6007.54,
    "ambiguous_zero": false,
    "rank": 2,
    "of": 20,
@@ -67884,7 +67884,7 @@
    "level": "country",
    "kind": "rank",
    "period": "2025",
-   "value": 0.01053631,
+   "value": 0.01053622,
    "ambiguous_zero": false,
    "rank": 2,
    "of": 20,
@@ -85200,7 +85200,7 @@
    ],
    "incomplete_year": {
     "year": 2026,
-    "last_week": 39,
+    "last_week": 47,
     "weeks": [
      {
       "week": 1,
@@ -85340,23 +85340,55 @@
      },
      {
       "week": 35,
-      "value": 883999.4
+      "value": 883999.43
      },
      {
       "week": 36,
-      "value": 921934.79
+      "value": 921934.82
      },
      {
       "week": 37,
-      "value": 966560.83
+      "value": 966560.86
      },
      {
       "week": 38,
-      "value": 987167.99
+      "value": 987168.02
      },
      {
       "week": 39,
-      "value": 1006505.32
+      "value": 1007302.71
+     },
+     {
+      "week": 40,
+      "value": 1018913.72
+     },
+     {
+      "week": 41,
+      "value": 1033278.33
+     },
+     {
+      "week": 42,
+      "value": 1057608.73
+     },
+     {
+      "week": 43,
+      "value": 1082501.54
+     },
+     {
+      "week": 44,
+      "value": 1108224.42
+     },
+     {
+      "week": 45,
+      "value": 1142603.01
+     },
+     {
+      "week": 46,
+      "value": 1168033.0
+     },
+     {
+      "week": 47,
+      "value": 1193161.06
      }
     ]
    }
@@ -85778,7 +85810,7 @@
    ],
    "incomplete_year": {
     "year": 2026,
-    "last_week": 39,
+    "last_week": 47,
     "weeks": [
      {
       "week": 1,
@@ -85894,47 +85926,79 @@
      },
      {
       "week": 29,
-      "value": 196088.36
+      "value": 196089.12
      },
      {
       "week": 30,
-      "value": 197674.55
+      "value": 197675.45
      },
      {
       "week": 31,
-      "value": 201344.61
+      "value": 201359.44
      },
      {
       "week": 32,
-      "value": 204521.76
+      "value": 204536.59
      },
      {
       "week": 33,
-      "value": 211012.25
+      "value": 211028.37
      },
      {
       "week": 34,
-      "value": 218309.55
+      "value": 218485.57
      },
      {
       "week": 35,
-      "value": 225887.67
+      "value": 226688.99
      },
      {
       "week": 36,
-      "value": 232171.17
+      "value": 233126.34
      },
      {
       "week": 37,
-      "value": 241460.5
+      "value": 243275.51
      },
      {
       "week": 38,
-      "value": 248656.3
+      "value": 251549.83
      },
      {
       "week": 39,
-      "value": 254301.69
+      "value": 260489.05
+     },
+     {
+      "week": 40,
+      "value": 269288.62
+     },
+     {
+      "week": 41,
+      "value": 277531.26
+     },
+     {
+      "week": 42,
+      "value": 285608.6
+     },
+     {
+      "week": 43,
+      "value": 291014.68
+     },
+     {
+      "week": 44,
+      "value": 295409.3
+     },
+     {
+      "week": 45,
+      "value": 297541.22
+     },
+     {
+      "week": 46,
+      "value": 299567.61
+     },
+     {
+      "week": 47,
+      "value": 301531.25
      }
     ]
    }
@@ -86356,7 +86420,7 @@
    ],
    "incomplete_year": {
     "year": 2026,
-    "last_week": 39,
+    "last_week": 47,
     "weeks": [
      {
       "week": 1,
@@ -86508,11 +86572,43 @@
      },
      {
       "week": 38,
-      "value": 90289.85
+      "value": 90290.0
      },
      {
       "week": 39,
-      "value": 90732.53
+      "value": 90790.03
+     },
+     {
+      "week": 40,
+      "value": 91381.68
+     },
+     {
+      "week": 41,
+      "value": 92087.12
+     },
+     {
+      "week": 42,
+      "value": 92406.24
+     },
+     {
+      "week": 43,
+      "value": 93067.72
+     },
+     {
+      "week": 44,
+      "value": 93437.81
+     },
+     {
+      "week": 45,
+      "value": 93488.0
+     },
+     {
+      "week": 46,
+      "value": 93519.59
+     },
+     {
+      "week": 47,
+      "value": 93555.86
      }
     ]
    }
@@ -86934,7 +87030,7 @@
    ],
    "incomplete_year": {
     "year": 2026,
-    "last_week": 39,
+    "last_week": 47,
     "weeks": [
      {
       "week": 1,
@@ -87078,19 +87174,51 @@
      },
      {
       "week": 36,
-      "value": 83346.31
+      "value": 83346.39
      },
      {
       "week": 37,
-      "value": 84049.54
+      "value": 84056.12
      },
      {
       "week": 38,
-      "value": 84449.71
+      "value": 84456.29
      },
      {
       "week": 39,
-      "value": 84949.21
+      "value": 84898.68
+     },
+     {
+      "week": 40,
+      "value": 85304.77
+     },
+     {
+      "week": 41,
+      "value": 85731.45
+     },
+     {
+      "week": 42,
+      "value": 86415.97
+     },
+     {
+      "week": 43,
+      "value": 86805.26
+     },
+     {
+      "week": 44,
+      "value": 87443.84
+     },
+     {
+      "week": 45,
+      "value": 87838.86
+     },
+     {
+      "week": 46,
+      "value": 88493.5
+     },
+     {
+      "week": 47,
+      "value": 88866.12
      }
     ]
    }
@@ -87512,7 +87640,7 @@
    ],
    "incomplete_year": {
     "year": 2026,
-    "last_week": 39,
+    "last_week": 47,
     "weeks": [
      {
       "week": 1,
@@ -87656,19 +87784,51 @@
      },
      {
       "week": 36,
-      "value": 152372.71
+      "value": 152419.16
      },
      {
       "week": 37,
-      "value": 159494.98
+      "value": 159622.87
      },
      {
       "week": 38,
-      "value": 166429.27
+      "value": 166777.15
      },
      {
       "week": 39,
-      "value": 172256.37
+      "value": 174808.92
+     },
+     {
+      "week": 40,
+      "value": 182251.36
+     },
+     {
+      "week": 41,
+      "value": 190936.76
+     },
+     {
+      "week": 42,
+      "value": 203885.11
+     },
+     {
+      "week": 43,
+      "value": 212849.62
+     },
+     {
+      "week": 44,
+      "value": 222109.78
+     },
+     {
+      "week": 45,
+      "value": 241697.6
+     },
+     {
+      "week": 46,
+      "value": 250252.86
+     },
+     {
+      "week": 47,
+      "value": 257120.42
      }
     ]
    }
@@ -88090,7 +88250,7 @@
    ],
    "incomplete_year": {
     "year": 2026,
-    "last_week": 39,
+    "last_week": 47,
     "weeks": [
      {
       "week": 1,
@@ -88206,47 +88366,79 @@
      },
      {
       "week": 29,
-      "value": 75467.58
+      "value": 75471.36
      },
      {
       "week": 30,
-      "value": 78228.68
+      "value": 78232.46
      },
      {
       "week": 31,
-      "value": 81924.11
+      "value": 81927.89
      },
      {
       "week": 32,
-      "value": 88398.16
+      "value": 88407.68
      },
      {
       "week": 33,
-      "value": 96610.21
+      "value": 96619.73
      },
      {
       "week": 34,
-      "value": 105491.24
+      "value": 105495.19
      },
      {
       "week": 35,
-      "value": 115145.5
+      "value": 115149.41
      },
      {
       "week": 36,
-      "value": 120665.61
+      "value": 120669.52
      },
      {
       "week": 37,
-      "value": 132001.02
+      "value": 132007.81
      },
      {
       "week": 38,
-      "value": 146875.21
+      "value": 147477.96
      },
      {
       "week": 39,
-      "value": 156509.05
+      "value": 158810.24
+     },
+     {
+      "week": 40,
+      "value": 171860.23
+     },
+     {
+      "week": 41,
+      "value": 183174.9
+     },
+     {
+      "week": 42,
+      "value": 190732.27
+     },
+     {
+      "week": 43,
+      "value": 199736.42
+     },
+     {
+      "week": 44,
+      "value": 207043.25
+     },
+     {
+      "week": 45,
+      "value": 215830.04
+     },
+     {
+      "week": 46,
+      "value": 223342.32
+     },
+     {
+      "week": 47,
+      "value": 234100.77
      }
     ]
    }
@@ -88668,7 +88860,7 @@
    ],
    "incomplete_year": {
     "year": 2026,
-    "last_week": 39,
+    "last_week": 47,
     "weeks": [
      {
       "week": 1,
@@ -88784,47 +88976,79 @@
      },
      {
       "week": 29,
-      "value": 1067546.18
+      "value": 1067550.72
      },
      {
       "week": 30,
-      "value": 1135153.19
+      "value": 1135157.87
      },
      {
       "week": 31,
-      "value": 1209421.2
+      "value": 1209439.81
      },
      {
       "week": 32,
-      "value": 1279105.4
+      "value": 1279129.75
      },
      {
       "week": 33,
-      "value": 1369065.63
+      "value": 1369091.27
      },
      {
       "week": 34,
-      "value": 1459324.73
+      "value": 1459504.7
      },
      {
       "week": 35,
-      "value": 1540953.08
+      "value": 1541758.34
      },
      {
       "week": 36,
-      "value": 1598941.71
+      "value": 1599947.35
      },
      {
       "week": 37,
-      "value": 1673071.79
+      "value": 1675028.09
      },
      {
       "week": 38,
-      "value": 1723869.78
+      "value": 1727720.7
      },
      {
       "week": 39,
-      "value": 1765255.62
+      "value": 1777101.08
+     },
+     {
+      "week": 40,
+      "value": 1819001.83
+     },
+     {
+      "week": 41,
+      "value": 1862741.27
+     },
+     {
+      "week": 42,
+      "value": 1916658.37
+     },
+     {
+      "week": 43,
+      "value": 1965976.69
+     },
+     {
+      "week": 44,
+      "value": 2013669.85
+     },
+     {
+      "week": 45,
+      "value": 2079000.18
+     },
+     {
+      "week": 46,
+      "value": 2123210.33
+     },
+     {
+      "week": 47,
+      "value": 2168336.93
      }
     ]
    }
