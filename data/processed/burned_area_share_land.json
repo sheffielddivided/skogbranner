@@ -366,7 +366,25 @@
   "level": "country",
   "period": "2026",
   "indicator": "burned_area_share_land",
-  "value": 0.00809765,
+  "value": 0.00881006,
+  "unit": "share",
+  "source_id": "K4",
+  "series_id": "effis_rda_annual_burned_area_share_land",
+  "quality": "measured",
+  "footnotes": [
+   "f_sensor_break",
+   "f_min_fire_size",
+   "f_coverage_change",
+   "f_product_level"
+  ]
+ },
+ {
+  "entity": "ALB",
+  "entity_name": "Albania",
+  "level": "country",
+  "period": "2027",
+  "indicator": "burned_area_share_land",
+  "value": 0.0,
   "unit": "share",
   "source_id": "K4",
   "series_id": "effis_rda_annual_burned_area_share_land",
@@ -376,7 +394,8 @@
    "f_min_fire_size",
    "f_coverage_change",
    "f_product_level",
-   "f_incomplete_year"
+   "f_incomplete_year",
+   "f_zero_no_detection"
   ]
  },
  {
@@ -764,6 +783,25 @@
   "entity_name": "Andorra",
   "level": "country",
   "period": "2026",
+  "indicator": "burned_area_share_land",
+  "value": 0.0,
+  "unit": "share",
+  "source_id": "K4",
+  "series_id": "effis_rda_annual_burned_area_share_land",
+  "quality": "measured",
+  "footnotes": [
+   "f_sensor_break",
+   "f_min_fire_size",
+   "f_coverage_change",
+   "f_product_level",
+   "f_zero_no_detection"
+  ]
+ },
+ {
+  "entity": "AND",
+  "entity_name": "Andorra",
+  "level": "country",
+  "period": "2027",
   "indicator": "burned_area_share_land",
   "value": 0.0,
   "unit": "share",
@@ -1164,6 +1202,25 @@
   "entity_name": "De forente arabiske emirater",
   "level": "country",
   "period": "2026",
+  "indicator": "burned_area_share_land",
+  "value": 0.0,
+  "unit": "share",
+  "source_id": "K4",
+  "series_id": "effis_rda_annual_burned_area_share_land",
+  "quality": "measured",
+  "footnotes": [
+   "f_sensor_break",
+   "f_min_fire_size",
+   "f_coverage_change",
+   "f_product_level",
+   "f_zero_no_detection"
+  ]
+ },
+ {
+  "entity": "ARE",
+  "entity_name": "De forente arabiske emirater",
+  "level": "country",
+  "period": "2027",
   "indicator": "burned_area_share_land",
   "value": 0.0,
   "unit": "share",
@@ -1568,8 +1625,27 @@
    "f_sensor_break",
    "f_min_fire_size",
    "f_coverage_change",
+   "f_product_level"
+  ]
+ },
+ {
+  "entity": "AUT",
+  "entity_name": "Østerrike",
+  "level": "country",
+  "period": "2027",
+  "indicator": "burned_area_share_land",
+  "value": 0.0,
+  "unit": "share",
+  "source_id": "K4",
+  "series_id": "effis_rda_annual_burned_area_share_land",
+  "quality": "measured",
+  "footnotes": [
+   "f_sensor_break",
+   "f_min_fire_size",
+   "f_coverage_change",
    "f_product_level",
-   "f_incomplete_year"
+   "f_incomplete_year",
+   "f_zero_no_detection"
   ]
  },
  {
@@ -1958,8 +2034,27 @@
    "f_sensor_break",
    "f_min_fire_size",
    "f_coverage_change",
+   "f_product_level"
+  ]
+ },
+ {
+  "entity": "BEL",
+  "entity_name": "Belgia",
+  "level": "country",
+  "period": "2027",
+  "indicator": "burned_area_share_land",
+  "value": 0.0,
+  "unit": "share",
+  "source_id": "K4",
+  "series_id": "effis_rda_annual_burned_area_share_land",
+  "quality": "measured",
+  "footnotes": [
+   "f_sensor_break",
+   "f_min_fire_size",
+   "f_coverage_change",
    "f_product_level",
-   "f_incomplete_year"
+   "f_incomplete_year",
+   "f_zero_no_detection"
   ]
  },
  {
@@ -2330,7 +2425,25 @@
   "level": "country",
   "period": "2026",
   "indicator": "burned_area_share_land",
-  "value": 0.00055868,
+  "value": 0.00078894,
+  "unit": "share",
+  "source_id": "K4",
+  "series_id": "effis_rda_annual_burned_area_share_land",
+  "quality": "measured",
+  "footnotes": [
+   "f_sensor_break",
+   "f_min_fire_size",
+   "f_coverage_change",
+   "f_product_level"
+  ]
+ },
+ {
+  "entity": "BGR",
+  "entity_name": "Bulgaria",
+  "level": "country",
+  "period": "2027",
+  "indicator": "burned_area_share_land",
+  "value": 0.0,
   "unit": "share",
   "source_id": "K4",
   "series_id": "effis_rda_annual_burned_area_share_land",
@@ -2340,7 +2453,8 @@
    "f_min_fire_size",
    "f_coverage_change",
    "f_product_level",
-   "f_incomplete_year"
+   "f_incomplete_year",
+   "f_zero_no_detection"
   ]
  },
  {
@@ -2728,6 +2842,25 @@
   "entity_name": "Bahrain",
   "level": "country",
   "period": "2026",
+  "indicator": "burned_area_share_land",
+  "value": 0.0,
+  "unit": "share",
+  "source_id": "K4",
+  "series_id": "effis_rda_annual_burned_area_share_land",
+  "quality": "measured",
+  "footnotes": [
+   "f_sensor_break",
+   "f_min_fire_size",
+   "f_coverage_change",
+   "f_product_level",
+   "f_zero_no_detection"
+  ]
+ },
+ {
+  "entity": "BHR",
+  "entity_name": "Bahrain",
+  "level": "country",
+  "period": "2027",
   "indicator": "burned_area_share_land",
   "value": 0.0,
   "unit": "share",
@@ -3110,7 +3243,25 @@
   "level": "country",
   "period": "2026",
   "indicator": "burned_area_share_land",
-  "value": 0.01554031,
+  "value": 0.01598423,
+  "unit": "share",
+  "source_id": "K4",
+  "series_id": "effis_rda_annual_burned_area_share_land",
+  "quality": "measured",
+  "footnotes": [
+   "f_sensor_break",
+   "f_min_fire_size",
+   "f_coverage_change",
+   "f_product_level"
+  ]
+ },
+ {
+  "entity": "BIH",
+  "entity_name": "Bosnia-Hercegovina",
+  "level": "country",
+  "period": "2027",
+  "indicator": "burned_area_share_land",
+  "value": 0.0,
   "unit": "share",
   "source_id": "K4",
   "series_id": "effis_rda_annual_burned_area_share_land",
@@ -3120,7 +3271,8 @@
    "f_min_fire_size",
    "f_coverage_change",
    "f_product_level",
-   "f_incomplete_year"
+   "f_incomplete_year",
+   "f_zero_no_detection"
   ]
  },
  {
@@ -3516,6 +3668,25 @@
    "f_min_fire_size",
    "f_coverage_change",
    "f_product_level",
+   "f_zero_no_detection"
+  ]
+ },
+ {
+  "entity": "CHE",
+  "entity_name": "Sveits",
+  "level": "country",
+  "period": "2027",
+  "indicator": "burned_area_share_land",
+  "value": 0.0,
+  "unit": "share",
+  "source_id": "K4",
+  "series_id": "effis_rda_annual_burned_area_share_land",
+  "quality": "measured",
+  "footnotes": [
+   "f_sensor_break",
+   "f_min_fire_size",
+   "f_coverage_change",
+   "f_product_level",
    "f_incomplete_year",
    "f_zero_no_detection"
   ]
@@ -3896,8 +4067,27 @@
    "f_sensor_break",
    "f_min_fire_size",
    "f_coverage_change",
+   "f_product_level"
+  ]
+ },
+ {
+  "entity": "CYP",
+  "entity_name": "Kypros",
+  "level": "country",
+  "period": "2027",
+  "indicator": "burned_area_share_land",
+  "value": 0.0,
+  "unit": "share",
+  "source_id": "K4",
+  "series_id": "effis_rda_annual_burned_area_share_land",
+  "quality": "measured",
+  "footnotes": [
+   "f_sensor_break",
+   "f_min_fire_size",
+   "f_coverage_change",
    "f_product_level",
-   "f_incomplete_year"
+   "f_incomplete_year",
+   "f_zero_no_detection"
   ]
  },
  {
@@ -4293,8 +4483,27 @@
    "f_sensor_break",
    "f_min_fire_size",
    "f_coverage_change",
+   "f_product_level"
+  ]
+ },
+ {
+  "entity": "CZE",
+  "entity_name": "Tsjekkia",
+  "level": "country",
+  "period": "2027",
+  "indicator": "burned_area_share_land",
+  "value": 0.0,
+  "unit": "share",
+  "source_id": "K4",
+  "series_id": "effis_rda_annual_burned_area_share_land",
+  "quality": "measured",
+  "footnotes": [
+   "f_sensor_break",
+   "f_min_fire_size",
+   "f_coverage_change",
    "f_product_level",
-   "f_incomplete_year"
+   "f_incomplete_year",
+   "f_zero_no_detection"
   ]
  },
  {
@@ -4671,7 +4880,25 @@
   "level": "country",
   "period": "2026",
   "indicator": "burned_area_share_land",
-  "value": 9.075e-05,
+  "value": 9.31e-05,
+  "unit": "share",
+  "source_id": "K4",
+  "series_id": "effis_rda_annual_burned_area_share_land",
+  "quality": "measured",
+  "footnotes": [
+   "f_sensor_break",
+   "f_min_fire_size",
+   "f_coverage_change",
+   "f_product_level"
+  ]
+ },
+ {
+  "entity": "DEU",
+  "entity_name": "Tyskland",
+  "level": "country",
+  "period": "2027",
+  "indicator": "burned_area_share_land",
+  "value": 0.0,
   "unit": "share",
   "source_id": "K4",
   "series_id": "effis_rda_annual_burned_area_share_land",
@@ -4681,7 +4908,8 @@
    "f_min_fire_size",
    "f_coverage_change",
    "f_product_level",
-   "f_incomplete_year"
+   "f_incomplete_year",
+   "f_zero_no_detection"
   ]
  },
  {
@@ -5072,8 +5300,27 @@
    "f_sensor_break",
    "f_min_fire_size",
    "f_coverage_change",
+   "f_product_level"
+  ]
+ },
+ {
+  "entity": "DNK",
+  "entity_name": "Danmark",
+  "level": "country",
+  "period": "2027",
+  "indicator": "burned_area_share_land",
+  "value": 0.0,
+  "unit": "share",
+  "source_id": "K4",
+  "series_id": "effis_rda_annual_burned_area_share_land",
+  "quality": "measured",
+  "footnotes": [
+   "f_sensor_break",
+   "f_min_fire_size",
+   "f_coverage_change",
    "f_product_level",
-   "f_incomplete_year"
+   "f_incomplete_year",
+   "f_zero_no_detection"
   ]
  },
  {
@@ -5445,7 +5692,25 @@
   "level": "country",
   "period": "2026",
   "indicator": "burned_area_share_land",
-  "value": 0.00152844,
+  "value": 0.00152981,
+  "unit": "share",
+  "source_id": "K4",
+  "series_id": "effis_rda_annual_burned_area_share_land",
+  "quality": "measured",
+  "footnotes": [
+   "f_sensor_break",
+   "f_min_fire_size",
+   "f_coverage_change",
+   "f_product_level"
+  ]
+ },
+ {
+  "entity": "DZA",
+  "entity_name": "Algerie",
+  "level": "country",
+  "period": "2027",
+  "indicator": "burned_area_share_land",
+  "value": 0.0,
   "unit": "share",
   "source_id": "K4",
   "series_id": "effis_rda_annual_burned_area_share_land",
@@ -5455,7 +5720,8 @@
    "f_min_fire_size",
    "f_coverage_change",
    "f_product_level",
-   "f_incomplete_year"
+   "f_incomplete_year",
+   "f_zero_no_detection"
   ]
  },
  {
@@ -5853,6 +6119,25 @@
    "f_min_fire_size",
    "f_coverage_change",
    "f_product_level",
+   "f_zero_no_detection"
+  ]
+ },
+ {
+  "entity": "EGY",
+  "entity_name": "Egypt",
+  "level": "country",
+  "period": "2027",
+  "indicator": "burned_area_share_land",
+  "value": 0.0,
+  "unit": "share",
+  "source_id": "K4",
+  "series_id": "effis_rda_annual_burned_area_share_land",
+  "quality": "measured",
+  "footnotes": [
+   "f_sensor_break",
+   "f_min_fire_size",
+   "f_coverage_change",
+   "f_product_level",
    "f_incomplete_year",
    "f_zero_no_detection"
   ]
@@ -6223,7 +6508,25 @@
   "level": "country",
   "period": "2026",
   "indicator": "burned_area_share_land",
-  "value": 0.00594472,
+  "value": 0.0059671,
+  "unit": "share",
+  "source_id": "K4",
+  "series_id": "effis_rda_annual_burned_area_share_land",
+  "quality": "measured",
+  "footnotes": [
+   "f_sensor_break",
+   "f_min_fire_size",
+   "f_coverage_change",
+   "f_product_level"
+  ]
+ },
+ {
+  "entity": "ESP",
+  "entity_name": "Spania",
+  "level": "country",
+  "period": "2027",
+  "indicator": "burned_area_share_land",
+  "value": 0.0,
   "unit": "share",
   "source_id": "K4",
   "series_id": "effis_rda_annual_burned_area_share_land",
@@ -6233,7 +6536,8 @@
    "f_min_fire_size",
    "f_coverage_change",
    "f_product_level",
-   "f_incomplete_year"
+   "f_incomplete_year",
+   "f_zero_no_detection"
   ]
  },
  {
@@ -6629,8 +6933,27 @@
    "f_sensor_break",
    "f_min_fire_size",
    "f_coverage_change",
+   "f_product_level"
+  ]
+ },
+ {
+  "entity": "EST",
+  "entity_name": "Estland",
+  "level": "country",
+  "period": "2027",
+  "indicator": "burned_area_share_land",
+  "value": 0.0,
+  "unit": "share",
+  "source_id": "K4",
+  "series_id": "effis_rda_annual_burned_area_share_land",
+  "quality": "measured",
+  "footnotes": [
+   "f_sensor_break",
+   "f_min_fire_size",
+   "f_coverage_change",
    "f_product_level",
-   "f_incomplete_year"
+   "f_incomplete_year",
+   "f_zero_no_detection"
   ]
  },
  {
@@ -7021,8 +7344,27 @@
    "f_sensor_break",
    "f_min_fire_size",
    "f_coverage_change",
+   "f_product_level"
+  ]
+ },
+ {
+  "entity": "FIN",
+  "entity_name": "Finland",
+  "level": "country",
+  "period": "2027",
+  "indicator": "burned_area_share_land",
+  "value": 0.0,
+  "unit": "share",
+  "source_id": "K4",
+  "series_id": "effis_rda_annual_burned_area_share_land",
+  "quality": "measured",
+  "footnotes": [
+   "f_sensor_break",
+   "f_min_fire_size",
+   "f_coverage_change",
    "f_product_level",
-   "f_incomplete_year"
+   "f_incomplete_year",
+   "f_zero_no_detection"
   ]
  },
  {
@@ -7391,7 +7733,25 @@
   "level": "country",
   "period": "2026",
   "indicator": "burned_area_share_land",
-  "value": 0.0017929,
+  "value": 0.00181533,
+  "unit": "share",
+  "source_id": "K4",
+  "series_id": "effis_rda_annual_burned_area_share_land",
+  "quality": "measured",
+  "footnotes": [
+   "f_sensor_break",
+   "f_min_fire_size",
+   "f_coverage_change",
+   "f_product_level"
+  ]
+ },
+ {
+  "entity": "FRA",
+  "entity_name": "Frankrike",
+  "level": "country",
+  "period": "2027",
+  "indicator": "burned_area_share_land",
+  "value": 0.0,
   "unit": "share",
   "source_id": "K4",
   "series_id": "effis_rda_annual_burned_area_share_land",
@@ -7401,7 +7761,8 @@
    "f_min_fire_size",
    "f_coverage_change",
    "f_product_level",
-   "f_incomplete_year"
+   "f_incomplete_year",
+   "f_zero_no_detection"
   ]
  },
  {
@@ -7776,7 +8137,25 @@
   "level": "country",
   "period": "2026",
   "indicator": "burned_area_share_land",
-  "value": 0.00102313,
+  "value": 0.00103557,
+  "unit": "share",
+  "source_id": "K4",
+  "series_id": "effis_rda_annual_burned_area_share_land",
+  "quality": "measured",
+  "footnotes": [
+   "f_sensor_break",
+   "f_min_fire_size",
+   "f_coverage_change",
+   "f_product_level"
+  ]
+ },
+ {
+  "entity": "GBR",
+  "entity_name": "Storbritannia",
+  "level": "country",
+  "period": "2027",
+  "indicator": "burned_area_share_land",
+  "value": 0.0,
   "unit": "share",
   "source_id": "K4",
   "series_id": "effis_rda_annual_burned_area_share_land",
@@ -7786,7 +8165,8 @@
    "f_min_fire_size",
    "f_coverage_change",
    "f_product_level",
-   "f_incomplete_year"
+   "f_incomplete_year",
+   "f_zero_no_detection"
   ]
  },
  {
@@ -8174,6 +8554,25 @@
   "entity_name": "Guadeloupe",
   "level": "country",
   "period": "2026",
+  "indicator": "burned_area_share_land",
+  "value": 0.0,
+  "unit": "share",
+  "source_id": "K4",
+  "series_id": "effis_rda_annual_burned_area_share_land",
+  "quality": "measured",
+  "footnotes": [
+   "f_sensor_break",
+   "f_min_fire_size",
+   "f_coverage_change",
+   "f_product_level",
+   "f_zero_no_detection"
+  ]
+ },
+ {
+  "entity": "GLP",
+  "entity_name": "Guadeloupe",
+  "level": "country",
+  "period": "2027",
   "indicator": "burned_area_share_land",
   "value": 0.0,
   "unit": "share",
@@ -8555,7 +8954,25 @@
   "level": "country",
   "period": "2026",
   "indicator": "burned_area_share_land",
-  "value": 0.00263982,
+  "value": 0.00270139,
+  "unit": "share",
+  "source_id": "K4",
+  "series_id": "effis_rda_annual_burned_area_share_land",
+  "quality": "measured",
+  "footnotes": [
+   "f_sensor_break",
+   "f_min_fire_size",
+   "f_coverage_change",
+   "f_product_level"
+  ]
+ },
+ {
+  "entity": "GRC",
+  "entity_name": "Hellas",
+  "level": "country",
+  "period": "2027",
+  "indicator": "burned_area_share_land",
+  "value": 0.0,
   "unit": "share",
   "source_id": "K4",
   "series_id": "effis_rda_annual_burned_area_share_land",
@@ -8565,7 +8982,8 @@
    "f_min_fire_size",
    "f_coverage_change",
    "f_product_level",
-   "f_incomplete_year"
+   "f_incomplete_year",
+   "f_zero_no_detection"
   ]
  },
  {
@@ -8953,6 +9371,25 @@
   "entity_name": "Guyana",
   "level": "country",
   "period": "2026",
+  "indicator": "burned_area_share_land",
+  "value": 0.0,
+  "unit": "share",
+  "source_id": "K4",
+  "series_id": "effis_rda_annual_burned_area_share_land",
+  "quality": "measured",
+  "footnotes": [
+   "f_sensor_break",
+   "f_min_fire_size",
+   "f_coverage_change",
+   "f_product_level",
+   "f_zero_no_detection"
+  ]
+ },
+ {
+  "entity": "GUY",
+  "entity_name": "Guyana",
+  "level": "country",
+  "period": "2027",
   "indicator": "burned_area_share_land",
   "value": 0.0,
   "unit": "share",
@@ -9334,7 +9771,25 @@
   "level": "country",
   "period": "2026",
   "indicator": "burned_area_share_land",
-  "value": 0.00379707,
+  "value": 0.00384953,
+  "unit": "share",
+  "source_id": "K4",
+  "series_id": "effis_rda_annual_burned_area_share_land",
+  "quality": "measured",
+  "footnotes": [
+   "f_sensor_break",
+   "f_min_fire_size",
+   "f_coverage_change",
+   "f_product_level"
+  ]
+ },
+ {
+  "entity": "HRV",
+  "entity_name": "Kroatia",
+  "level": "country",
+  "period": "2027",
+  "indicator": "burned_area_share_land",
+  "value": 0.0,
   "unit": "share",
   "source_id": "K4",
   "series_id": "effis_rda_annual_burned_area_share_land",
@@ -9344,7 +9799,8 @@
    "f_min_fire_size",
    "f_coverage_change",
    "f_product_level",
-   "f_incomplete_year"
+   "f_incomplete_year",
+   "f_zero_no_detection"
   ]
  },
  {
@@ -9720,7 +10176,25 @@
   "level": "country",
   "period": "2026",
   "indicator": "burned_area_share_land",
-  "value": 0.00023078,
+  "value": 0.00023648,
+  "unit": "share",
+  "source_id": "K4",
+  "series_id": "effis_rda_annual_burned_area_share_land",
+  "quality": "measured",
+  "footnotes": [
+   "f_sensor_break",
+   "f_min_fire_size",
+   "f_coverage_change",
+   "f_product_level"
+  ]
+ },
+ {
+  "entity": "HUN",
+  "entity_name": "Ungarn",
+  "level": "country",
+  "period": "2027",
+  "indicator": "burned_area_share_land",
+  "value": 0.0,
   "unit": "share",
   "source_id": "K4",
   "series_id": "effis_rda_annual_burned_area_share_land",
@@ -9730,7 +10204,8 @@
    "f_min_fire_size",
    "f_coverage_change",
    "f_product_level",
-   "f_incomplete_year"
+   "f_incomplete_year",
+   "f_zero_no_detection"
   ]
  },
  {
@@ -10114,8 +10589,27 @@
    "f_sensor_break",
    "f_min_fire_size",
    "f_coverage_change",
+   "f_product_level"
+  ]
+ },
+ {
+  "entity": "IRL",
+  "entity_name": "Irland",
+  "level": "country",
+  "period": "2027",
+  "indicator": "burned_area_share_land",
+  "value": 0.0,
+  "unit": "share",
+  "source_id": "K4",
+  "series_id": "effis_rda_annual_burned_area_share_land",
+  "quality": "measured",
+  "footnotes": [
+   "f_sensor_break",
+   "f_min_fire_size",
+   "f_coverage_change",
    "f_product_level",
-   "f_incomplete_year"
+   "f_incomplete_year",
+   "f_zero_no_detection"
   ]
  },
  {
@@ -10501,6 +10995,25 @@
   "entity_name": "Iran",
   "level": "country",
   "period": "2026",
+  "indicator": "burned_area_share_land",
+  "value": 0.0,
+  "unit": "share",
+  "source_id": "K4",
+  "series_id": "effis_rda_annual_burned_area_share_land",
+  "quality": "measured",
+  "footnotes": [
+   "f_sensor_break",
+   "f_min_fire_size",
+   "f_coverage_change",
+   "f_product_level",
+   "f_zero_no_detection"
+  ]
+ },
+ {
+  "entity": "IRN",
+  "entity_name": "Iran",
+  "level": "country",
+  "period": "2027",
   "indicator": "burned_area_share_land",
   "value": 0.0,
   "unit": "share",
@@ -10908,6 +11421,25 @@
    "f_min_fire_size",
    "f_coverage_change",
    "f_product_level",
+   "f_zero_no_detection"
+  ]
+ },
+ {
+  "entity": "IRQ",
+  "entity_name": "Irak",
+  "level": "country",
+  "period": "2027",
+  "indicator": "burned_area_share_land",
+  "value": 0.0,
+  "unit": "share",
+  "source_id": "K4",
+  "series_id": "effis_rda_annual_burned_area_share_land",
+  "quality": "measured",
+  "footnotes": [
+   "f_sensor_break",
+   "f_min_fire_size",
+   "f_coverage_change",
+   "f_product_level",
    "f_incomplete_year",
    "f_zero_no_detection"
   ]
@@ -11297,6 +11829,25 @@
   "entity_name": "Island",
   "level": "country",
   "period": "2026",
+  "indicator": "burned_area_share_land",
+  "value": 0.0,
+  "unit": "share",
+  "source_id": "K4",
+  "series_id": "effis_rda_annual_burned_area_share_land",
+  "quality": "measured",
+  "footnotes": [
+   "f_sensor_break",
+   "f_min_fire_size",
+   "f_coverage_change",
+   "f_product_level",
+   "f_zero_no_detection"
+  ]
+ },
+ {
+  "entity": "ISL",
+  "entity_name": "Island",
+  "level": "country",
+  "period": "2027",
   "indicator": "burned_area_share_land",
   "value": 0.0,
   "unit": "share",
@@ -11692,8 +12243,27 @@
    "f_sensor_break",
    "f_min_fire_size",
    "f_coverage_change",
+   "f_product_level"
+  ]
+ },
+ {
+  "entity": "ISR",
+  "entity_name": "Israel",
+  "level": "country",
+  "period": "2027",
+  "indicator": "burned_area_share_land",
+  "value": 0.0,
+  "unit": "share",
+  "source_id": "K4",
+  "series_id": "effis_rda_annual_burned_area_share_land",
+  "quality": "measured",
+  "footnotes": [
+   "f_sensor_break",
+   "f_min_fire_size",
+   "f_coverage_change",
    "f_product_level",
-   "f_incomplete_year"
+   "f_incomplete_year",
+   "f_zero_no_detection"
   ]
  },
  {
@@ -12062,7 +12632,25 @@
   "level": "country",
   "period": "2026",
   "indicator": "burned_area_share_land",
-  "value": 0.00378478,
+  "value": 0.00390185,
+  "unit": "share",
+  "source_id": "K4",
+  "series_id": "effis_rda_annual_burned_area_share_land",
+  "quality": "measured",
+  "footnotes": [
+   "f_sensor_break",
+   "f_min_fire_size",
+   "f_coverage_change",
+   "f_product_level"
+  ]
+ },
+ {
+  "entity": "ITA",
+  "entity_name": "Italia",
+  "level": "country",
+  "period": "2027",
+  "indicator": "burned_area_share_land",
+  "value": 0.0,
   "unit": "share",
   "source_id": "K4",
   "series_id": "effis_rda_annual_burned_area_share_land",
@@ -12072,7 +12660,8 @@
    "f_min_fire_size",
    "f_coverage_change",
    "f_product_level",
-   "f_incomplete_year"
+   "f_incomplete_year",
+   "f_zero_no_detection"
   ]
  },
  {
@@ -12467,8 +13056,27 @@
    "f_sensor_break",
    "f_min_fire_size",
    "f_coverage_change",
+   "f_product_level"
+  ]
+ },
+ {
+  "entity": "JOR",
+  "entity_name": "Jordan",
+  "level": "country",
+  "period": "2027",
+  "indicator": "burned_area_share_land",
+  "value": 0.0,
+  "unit": "share",
+  "source_id": "K4",
+  "series_id": "effis_rda_annual_burned_area_share_land",
+  "quality": "measured",
+  "footnotes": [
+   "f_sensor_break",
+   "f_min_fire_size",
+   "f_coverage_change",
    "f_product_level",
-   "f_incomplete_year"
+   "f_incomplete_year",
+   "f_zero_no_detection"
   ]
  },
  {
@@ -12856,6 +13464,25 @@
   "entity_name": "Kuwait",
   "level": "country",
   "period": "2026",
+  "indicator": "burned_area_share_land",
+  "value": 0.0,
+  "unit": "share",
+  "source_id": "K4",
+  "series_id": "effis_rda_annual_burned_area_share_land",
+  "quality": "measured",
+  "footnotes": [
+   "f_sensor_break",
+   "f_min_fire_size",
+   "f_coverage_change",
+   "f_product_level",
+   "f_zero_no_detection"
+  ]
+ },
+ {
+  "entity": "KWT",
+  "entity_name": "Kuwait",
+  "level": "country",
+  "period": "2027",
   "indicator": "burned_area_share_land",
   "value": 0.0,
   "unit": "share",
@@ -13246,7 +13873,25 @@
   "level": "country",
   "period": "2026",
   "indicator": "burned_area_share_land",
-  "value": 0.00652334,
+  "value": 0.00676717,
+  "unit": "share",
+  "source_id": "K4",
+  "series_id": "effis_rda_annual_burned_area_share_land",
+  "quality": "measured",
+  "footnotes": [
+   "f_sensor_break",
+   "f_min_fire_size",
+   "f_coverage_change",
+   "f_product_level"
+  ]
+ },
+ {
+  "entity": "LBN",
+  "entity_name": "Libanon",
+  "level": "country",
+  "period": "2027",
+  "indicator": "burned_area_share_land",
+  "value": 0.0,
   "unit": "share",
   "source_id": "K4",
   "series_id": "effis_rda_annual_burned_area_share_land",
@@ -13256,7 +13901,8 @@
    "f_min_fire_size",
    "f_coverage_change",
    "f_product_level",
-   "f_incomplete_year"
+   "f_incomplete_year",
+   "f_zero_no_detection"
   ]
  },
  {
@@ -13634,6 +14280,25 @@
   "entity_name": "Libya",
   "level": "country",
   "period": "2026",
+  "indicator": "burned_area_share_land",
+  "value": 0.0,
+  "unit": "share",
+  "source_id": "K4",
+  "series_id": "effis_rda_annual_burned_area_share_land",
+  "quality": "measured",
+  "footnotes": [
+   "f_sensor_break",
+   "f_min_fire_size",
+   "f_coverage_change",
+   "f_product_level",
+   "f_zero_no_detection"
+  ]
+ },
+ {
+  "entity": "LBY",
+  "entity_name": "Libya",
+  "level": "country",
+  "period": "2027",
   "indicator": "burned_area_share_land",
   "value": 0.0,
   "unit": "share",
@@ -14041,8 +14706,27 @@
    "f_sensor_break",
    "f_min_fire_size",
    "f_coverage_change",
+   "f_product_level"
+  ]
+ },
+ {
+  "entity": "LTU",
+  "entity_name": "Litauen",
+  "level": "country",
+  "period": "2027",
+  "indicator": "burned_area_share_land",
+  "value": 0.0,
+  "unit": "share",
+  "source_id": "K4",
+  "series_id": "effis_rda_annual_burned_area_share_land",
+  "quality": "measured",
+  "footnotes": [
+   "f_sensor_break",
+   "f_min_fire_size",
+   "f_coverage_change",
    "f_product_level",
-   "f_incomplete_year"
+   "f_incomplete_year",
+   "f_zero_no_detection"
   ]
  },
  {
@@ -14430,6 +15114,25 @@
   "entity_name": "Luxembourg",
   "level": "country",
   "period": "2026",
+  "indicator": "burned_area_share_land",
+  "value": 0.0,
+  "unit": "share",
+  "source_id": "K4",
+  "series_id": "effis_rda_annual_burned_area_share_land",
+  "quality": "measured",
+  "footnotes": [
+   "f_sensor_break",
+   "f_min_fire_size",
+   "f_coverage_change",
+   "f_product_level",
+   "f_zero_no_detection"
+  ]
+ },
+ {
+  "entity": "LUX",
+  "entity_name": "Luxembourg",
+  "level": "country",
+  "period": "2027",
   "indicator": "burned_area_share_land",
   "value": 0.0,
   "unit": "share",
@@ -14832,8 +15535,27 @@
    "f_sensor_break",
    "f_min_fire_size",
    "f_coverage_change",
+   "f_product_level"
+  ]
+ },
+ {
+  "entity": "LVA",
+  "entity_name": "Latvia",
+  "level": "country",
+  "period": "2027",
+  "indicator": "burned_area_share_land",
+  "value": 0.0,
+  "unit": "share",
+  "source_id": "K4",
+  "series_id": "effis_rda_annual_burned_area_share_land",
+  "quality": "measured",
+  "footnotes": [
+   "f_sensor_break",
+   "f_min_fire_size",
+   "f_coverage_change",
    "f_product_level",
-   "f_incomplete_year"
+   "f_incomplete_year",
+   "f_zero_no_detection"
   ]
  },
  {
@@ -15221,6 +15943,25 @@
   "entity_name": "Saint-Martin (FR)",
   "level": "country",
   "period": "2026",
+  "indicator": "burned_area_share_land",
+  "value": 0.0,
+  "unit": "share",
+  "source_id": "K4",
+  "series_id": "effis_rda_annual_burned_area_share_land",
+  "quality": "measured",
+  "footnotes": [
+   "f_sensor_break",
+   "f_min_fire_size",
+   "f_coverage_change",
+   "f_product_level",
+   "f_zero_no_detection"
+  ]
+ },
+ {
+  "entity": "MAF",
+  "entity_name": "Saint-Martin (FR)",
+  "level": "country",
+  "period": "2027",
   "indicator": "burned_area_share_land",
   "value": 0.0,
   "unit": "share",
@@ -15605,7 +16346,25 @@
   "level": "country",
   "period": "2026",
   "indicator": "burned_area_share_land",
-  "value": 9.193e-05,
+  "value": 0.00010275,
+  "unit": "share",
+  "source_id": "K4",
+  "series_id": "effis_rda_annual_burned_area_share_land",
+  "quality": "measured",
+  "footnotes": [
+   "f_sensor_break",
+   "f_min_fire_size",
+   "f_coverage_change",
+   "f_product_level"
+  ]
+ },
+ {
+  "entity": "MAR",
+  "entity_name": "Marokko",
+  "level": "country",
+  "period": "2027",
+  "indicator": "burned_area_share_land",
+  "value": 0.0,
   "unit": "share",
   "source_id": "K4",
   "series_id": "effis_rda_annual_burned_area_share_land",
@@ -15615,7 +16374,8 @@
    "f_min_fire_size",
    "f_coverage_change",
    "f_product_level",
-   "f_incomplete_year"
+   "f_incomplete_year",
+   "f_zero_no_detection"
   ]
  },
  {
@@ -16003,6 +16763,24 @@
   "level": "country",
   "period": "2026",
   "indicator": "burned_area_share_land",
+  "value": 9.66e-06,
+  "unit": "share",
+  "source_id": "K4",
+  "series_id": "effis_rda_annual_burned_area_share_land",
+  "quality": "measured",
+  "footnotes": [
+   "f_sensor_break",
+   "f_min_fire_size",
+   "f_coverage_change",
+   "f_product_level"
+  ]
+ },
+ {
+  "entity": "MDA",
+  "entity_name": "Moldova",
+  "level": "country",
+  "period": "2027",
+  "indicator": "burned_area_share_land",
   "value": 0.0,
   "unit": "share",
   "source_id": "K4",
@@ -16385,7 +17163,25 @@
   "level": "country",
   "period": "2026",
   "indicator": "burned_area_share_land",
-  "value": 0.0097582,
+  "value": 0.00998976,
+  "unit": "share",
+  "source_id": "K4",
+  "series_id": "effis_rda_annual_burned_area_share_land",
+  "quality": "measured",
+  "footnotes": [
+   "f_sensor_break",
+   "f_min_fire_size",
+   "f_coverage_change",
+   "f_product_level"
+  ]
+ },
+ {
+  "entity": "MKD",
+  "entity_name": "Nord-Makedonia",
+  "level": "country",
+  "period": "2027",
+  "indicator": "burned_area_share_land",
+  "value": 0.0,
   "unit": "share",
   "source_id": "K4",
   "series_id": "effis_rda_annual_burned_area_share_land",
@@ -16395,7 +17191,8 @@
    "f_min_fire_size",
    "f_coverage_change",
    "f_product_level",
-   "f_incomplete_year"
+   "f_incomplete_year",
+   "f_zero_no_detection"
   ]
  },
  {
@@ -16792,6 +17589,25 @@
    "f_min_fire_size",
    "f_coverage_change",
    "f_product_level",
+   "f_zero_no_detection"
+  ]
+ },
+ {
+  "entity": "MLT",
+  "entity_name": "Malta",
+  "level": "country",
+  "period": "2027",
+  "indicator": "burned_area_share_land",
+  "value": 0.0,
+  "unit": "share",
+  "source_id": "K4",
+  "series_id": "effis_rda_annual_burned_area_share_land",
+  "quality": "measured",
+  "footnotes": [
+   "f_sensor_break",
+   "f_min_fire_size",
+   "f_coverage_change",
+   "f_product_level",
    "f_incomplete_year",
    "f_zero_no_detection"
   ]
@@ -17164,7 +17980,25 @@
   "level": "country",
   "period": "2026",
   "indicator": "burned_area_share_land",
-  "value": 0.03072737,
+  "value": 0.03175772,
+  "unit": "share",
+  "source_id": "K4",
+  "series_id": "effis_rda_annual_burned_area_share_land",
+  "quality": "measured",
+  "footnotes": [
+   "f_sensor_break",
+   "f_min_fire_size",
+   "f_coverage_change",
+   "f_product_level"
+  ]
+ },
+ {
+  "entity": "MNE",
+  "entity_name": "Montenegro",
+  "level": "country",
+  "period": "2027",
+  "indicator": "burned_area_share_land",
+  "value": 0.0,
   "unit": "share",
   "source_id": "K4",
   "series_id": "effis_rda_annual_burned_area_share_land",
@@ -17174,7 +18008,8 @@
    "f_min_fire_size",
    "f_coverage_change",
    "f_product_level",
-   "f_incomplete_year"
+   "f_incomplete_year",
+   "f_zero_no_detection"
   ]
  },
  {
@@ -17562,6 +18397,25 @@
   "entity_name": "Martinique",
   "level": "country",
   "period": "2026",
+  "indicator": "burned_area_share_land",
+  "value": 0.0,
+  "unit": "share",
+  "source_id": "K4",
+  "series_id": "effis_rda_annual_burned_area_share_land",
+  "quality": "measured",
+  "footnotes": [
+   "f_sensor_break",
+   "f_min_fire_size",
+   "f_coverage_change",
+   "f_product_level",
+   "f_zero_no_detection"
+  ]
+ },
+ {
+  "entity": "MTQ",
+  "entity_name": "Martinique",
+  "level": "country",
+  "period": "2027",
   "indicator": "burned_area_share_land",
   "value": 0.0,
   "unit": "share",
@@ -17962,6 +18816,25 @@
   "entity_name": "Mayotte",
   "level": "country",
   "period": "2026",
+  "indicator": "burned_area_share_land",
+  "value": 0.0,
+  "unit": "share",
+  "source_id": "K4",
+  "series_id": "effis_rda_annual_burned_area_share_land",
+  "quality": "measured",
+  "footnotes": [
+   "f_sensor_break",
+   "f_min_fire_size",
+   "f_coverage_change",
+   "f_product_level",
+   "f_zero_no_detection"
+  ]
+ },
+ {
+  "entity": "MYT",
+  "entity_name": "Mayotte",
+  "level": "country",
+  "period": "2027",
   "indicator": "burned_area_share_land",
   "value": 0.0,
   "unit": "share",
@@ -18365,8 +19238,27 @@
    "f_sensor_break",
    "f_min_fire_size",
    "f_coverage_change",
+   "f_product_level"
+  ]
+ },
+ {
+  "entity": "NLD",
+  "entity_name": "Nederland",
+  "level": "country",
+  "period": "2027",
+  "indicator": "burned_area_share_land",
+  "value": 0.0,
+  "unit": "share",
+  "source_id": "K4",
+  "series_id": "effis_rda_annual_burned_area_share_land",
+  "quality": "measured",
+  "footnotes": [
+   "f_sensor_break",
+   "f_min_fire_size",
+   "f_coverage_change",
    "f_product_level",
-   "f_incomplete_year"
+   "f_incomplete_year",
+   "f_zero_no_detection"
   ]
  },
  {
@@ -18741,7 +19633,25 @@
   "level": "country",
   "period": "2026",
   "indicator": "burned_area_share_land",
-  "value": 4.998e-05,
+  "value": 5.319e-05,
+  "unit": "share",
+  "source_id": "K4",
+  "series_id": "effis_rda_annual_burned_area_share_land",
+  "quality": "measured",
+  "footnotes": [
+   "f_sensor_break",
+   "f_min_fire_size",
+   "f_coverage_change",
+   "f_product_level"
+  ]
+ },
+ {
+  "entity": "NOR",
+  "entity_name": "Norge",
+  "level": "country",
+  "period": "2027",
+  "indicator": "burned_area_share_land",
+  "value": 0.0,
   "unit": "share",
   "source_id": "K4",
   "series_id": "effis_rda_annual_burned_area_share_land",
@@ -18751,7 +19661,8 @@
    "f_min_fire_size",
    "f_coverage_change",
    "f_product_level",
-   "f_incomplete_year"
+   "f_incomplete_year",
+   "f_zero_no_detection"
   ]
  },
  {
@@ -19139,8 +20050,27 @@
    "f_sensor_break",
    "f_min_fire_size",
    "f_coverage_change",
+   "f_product_level"
+  ]
+ },
+ {
+  "entity": "POL",
+  "entity_name": "Polen",
+  "level": "country",
+  "period": "2027",
+  "indicator": "burned_area_share_land",
+  "value": 0.0,
+  "unit": "share",
+  "source_id": "K4",
+  "series_id": "effis_rda_annual_burned_area_share_land",
+  "quality": "measured",
+  "footnotes": [
+   "f_sensor_break",
+   "f_min_fire_size",
+   "f_coverage_change",
    "f_product_level",
-   "f_incomplete_year"
+   "f_incomplete_year",
+   "f_zero_no_detection"
   ]
  },
  {
@@ -19455,7 +20385,7 @@
   "level": "country",
   "period": "2023",
   "indicator": "burned_area_share_land",
-  "value": 0.00403658,
+  "value": 0.00403592,
   "unit": "share",
   "source_id": "K4",
   "series_id": "effis_rda_annual_burned_area_share_land",
@@ -19509,7 +20439,25 @@
   "level": "country",
   "period": "2026",
   "indicator": "burned_area_share_land",
-  "value": 0.00781216,
+  "value": 0.00812518,
+  "unit": "share",
+  "source_id": "K4",
+  "series_id": "effis_rda_annual_burned_area_share_land",
+  "quality": "measured",
+  "footnotes": [
+   "f_sensor_break",
+   "f_min_fire_size",
+   "f_coverage_change",
+   "f_product_level"
+  ]
+ },
+ {
+  "entity": "PRT",
+  "entity_name": "Portugal",
+  "level": "country",
+  "period": "2027",
+  "indicator": "burned_area_share_land",
+  "value": 0.0,
   "unit": "share",
   "source_id": "K4",
   "series_id": "effis_rda_annual_burned_area_share_land",
@@ -19519,7 +20467,8 @@
    "f_min_fire_size",
    "f_coverage_change",
    "f_product_level",
-   "f_incomplete_year"
+   "f_incomplete_year",
+   "f_zero_no_detection"
   ]
  },
  {
@@ -19909,8 +20858,27 @@
    "f_sensor_break",
    "f_min_fire_size",
    "f_coverage_change",
+   "f_product_level"
+  ]
+ },
+ {
+  "entity": "PSE",
+  "entity_name": "Palestina",
+  "level": "country",
+  "period": "2027",
+  "indicator": "burned_area_share_land",
+  "value": 0.0,
+  "unit": "share",
+  "source_id": "K4",
+  "series_id": "effis_rda_annual_burned_area_share_land",
+  "quality": "measured",
+  "footnotes": [
+   "f_sensor_break",
+   "f_min_fire_size",
+   "f_coverage_change",
    "f_product_level",
-   "f_incomplete_year"
+   "f_incomplete_year",
+   "f_zero_no_detection"
   ]
  },
  {
@@ -20298,6 +21266,25 @@
   "entity_name": "Qatar",
   "level": "country",
   "period": "2026",
+  "indicator": "burned_area_share_land",
+  "value": 0.0,
+  "unit": "share",
+  "source_id": "K4",
+  "series_id": "effis_rda_annual_burned_area_share_land",
+  "quality": "measured",
+  "footnotes": [
+   "f_sensor_break",
+   "f_min_fire_size",
+   "f_coverage_change",
+   "f_product_level",
+   "f_zero_no_detection"
+  ]
+ },
+ {
+  "entity": "QAT",
+  "entity_name": "Qatar",
+  "level": "country",
+  "period": "2027",
   "indicator": "burned_area_share_land",
   "value": 0.0,
   "unit": "share",
@@ -20698,6 +21685,25 @@
   "entity_name": "Réunion",
   "level": "country",
   "period": "2026",
+  "indicator": "burned_area_share_land",
+  "value": 0.0,
+  "unit": "share",
+  "source_id": "K4",
+  "series_id": "effis_rda_annual_burned_area_share_land",
+  "quality": "measured",
+  "footnotes": [
+   "f_sensor_break",
+   "f_min_fire_size",
+   "f_coverage_change",
+   "f_product_level",
+   "f_zero_no_detection"
+  ]
+ },
+ {
+  "entity": "REU",
+  "entity_name": "Réunion",
+  "level": "country",
+  "period": "2027",
   "indicator": "burned_area_share_land",
   "value": 0.0,
   "unit": "share",
@@ -21084,7 +22090,25 @@
   "level": "country",
   "period": "2026",
   "indicator": "burned_area_share_land",
-  "value": 0.00099531,
+  "value": 0.00126486,
+  "unit": "share",
+  "source_id": "K4",
+  "series_id": "effis_rda_annual_burned_area_share_land",
+  "quality": "measured",
+  "footnotes": [
+   "f_sensor_break",
+   "f_min_fire_size",
+   "f_coverage_change",
+   "f_product_level"
+  ]
+ },
+ {
+  "entity": "ROU",
+  "entity_name": "Romania",
+  "level": "country",
+  "period": "2027",
+  "indicator": "burned_area_share_land",
+  "value": 0.0,
   "unit": "share",
   "source_id": "K4",
   "series_id": "effis_rda_annual_burned_area_share_land",
@@ -21094,7 +22118,8 @@
    "f_min_fire_size",
    "f_coverage_change",
    "f_product_level",
-   "f_incomplete_year"
+   "f_incomplete_year",
+   "f_zero_no_detection"
   ]
  },
  {
@@ -21482,6 +22507,25 @@
   "entity_name": "Saudi-Arabia",
   "level": "country",
   "period": "2026",
+  "indicator": "burned_area_share_land",
+  "value": 0.0,
+  "unit": "share",
+  "source_id": "K4",
+  "series_id": "effis_rda_annual_burned_area_share_land",
+  "quality": "measured",
+  "footnotes": [
+   "f_sensor_break",
+   "f_min_fire_size",
+   "f_coverage_change",
+   "f_product_level",
+   "f_zero_no_detection"
+  ]
+ },
+ {
+  "entity": "SAU",
+  "entity_name": "Saudi-Arabia",
+  "level": "country",
+  "period": "2027",
   "indicator": "burned_area_share_land",
   "value": 0.0,
   "unit": "share",
@@ -21867,7 +22911,25 @@
   "level": "country",
   "period": "2026",
   "indicator": "burned_area_share_land",
-  "value": 0.0043605,
+  "value": 0.00480428,
+  "unit": "share",
+  "source_id": "K4",
+  "series_id": "effis_rda_annual_burned_area_share_land",
+  "quality": "measured",
+  "footnotes": [
+   "f_sensor_break",
+   "f_min_fire_size",
+   "f_coverage_change",
+   "f_product_level"
+  ]
+ },
+ {
+  "entity": "SRB",
+  "entity_name": "Serbia",
+  "level": "country",
+  "period": "2027",
+  "indicator": "burned_area_share_land",
+  "value": 0.0,
   "unit": "share",
   "source_id": "K4",
   "series_id": "effis_rda_annual_burned_area_share_land",
@@ -21877,7 +22939,8 @@
    "f_min_fire_size",
    "f_coverage_change",
    "f_product_level",
-   "f_incomplete_year"
+   "f_incomplete_year",
+   "f_zero_no_detection"
   ]
  },
  {
@@ -22262,7 +23325,25 @@
   "level": "country",
   "period": "2026",
   "indicator": "burned_area_share_land",
-  "value": 0.00023019,
+  "value": 0.00024095,
+  "unit": "share",
+  "source_id": "K4",
+  "series_id": "effis_rda_annual_burned_area_share_land",
+  "quality": "measured",
+  "footnotes": [
+   "f_sensor_break",
+   "f_min_fire_size",
+   "f_coverage_change",
+   "f_product_level"
+  ]
+ },
+ {
+  "entity": "SVK",
+  "entity_name": "Slovakia",
+  "level": "country",
+  "period": "2027",
+  "indicator": "burned_area_share_land",
+  "value": 0.0,
   "unit": "share",
   "source_id": "K4",
   "series_id": "effis_rda_annual_burned_area_share_land",
@@ -22272,7 +23353,8 @@
    "f_min_fire_size",
    "f_coverage_change",
    "f_product_level",
-   "f_incomplete_year"
+   "f_incomplete_year",
+   "f_zero_no_detection"
   ]
  },
  {
@@ -22659,8 +23741,27 @@
    "f_sensor_break",
    "f_min_fire_size",
    "f_coverage_change",
+   "f_product_level"
+  ]
+ },
+ {
+  "entity": "SVN",
+  "entity_name": "Slovenia",
+  "level": "country",
+  "period": "2027",
+  "indicator": "burned_area_share_land",
+  "value": 0.0,
+  "unit": "share",
+  "source_id": "K4",
+  "series_id": "effis_rda_annual_burned_area_share_land",
+  "quality": "measured",
+  "footnotes": [
+   "f_sensor_break",
+   "f_min_fire_size",
+   "f_coverage_change",
    "f_product_level",
-   "f_incomplete_year"
+   "f_incomplete_year",
+   "f_zero_no_detection"
   ]
  },
  {
@@ -23042,8 +24143,27 @@
    "f_sensor_break",
    "f_min_fire_size",
    "f_coverage_change",
+   "f_product_level"
+  ]
+ },
+ {
+  "entity": "SWE",
+  "entity_name": "Sverige",
+  "level": "country",
+  "period": "2027",
+  "indicator": "burned_area_share_land",
+  "value": 0.0,
+  "unit": "share",
+  "source_id": "K4",
+  "series_id": "effis_rda_annual_burned_area_share_land",
+  "quality": "measured",
+  "footnotes": [
+   "f_sensor_break",
+   "f_min_fire_size",
+   "f_coverage_change",
    "f_product_level",
-   "f_incomplete_year"
+   "f_incomplete_year",
+   "f_zero_no_detection"
   ]
  },
  {
@@ -23418,7 +24538,25 @@
   "level": "country",
   "period": "2026",
   "indicator": "burned_area_share_land",
-  "value": 4.324e-05,
+  "value": 4.732e-05,
+  "unit": "share",
+  "source_id": "K4",
+  "series_id": "effis_rda_annual_burned_area_share_land",
+  "quality": "measured",
+  "footnotes": [
+   "f_sensor_break",
+   "f_min_fire_size",
+   "f_coverage_change",
+   "f_product_level"
+  ]
+ },
+ {
+  "entity": "SYR",
+  "entity_name": "Syria",
+  "level": "country",
+  "period": "2027",
+  "indicator": "burned_area_share_land",
+  "value": 0.0,
   "unit": "share",
   "source_id": "K4",
   "series_id": "effis_rda_annual_burned_area_share_land",
@@ -23428,7 +24566,8 @@
    "f_min_fire_size",
    "f_coverage_change",
    "f_product_level",
-   "f_incomplete_year"
+   "f_incomplete_year",
+   "f_zero_no_detection"
   ]
  },
  {
@@ -23800,7 +24939,25 @@
   "level": "country",
   "period": "2026",
   "indicator": "burned_area_share_land",
-  "value": 0.00178552,
+  "value": 0.00186576,
+  "unit": "share",
+  "source_id": "K4",
+  "series_id": "effis_rda_annual_burned_area_share_land",
+  "quality": "measured",
+  "footnotes": [
+   "f_sensor_break",
+   "f_min_fire_size",
+   "f_coverage_change",
+   "f_product_level"
+  ]
+ },
+ {
+  "entity": "TUN",
+  "entity_name": "Tunisia",
+  "level": "country",
+  "period": "2027",
+  "indicator": "burned_area_share_land",
+  "value": 0.0,
   "unit": "share",
   "source_id": "K4",
   "series_id": "effis_rda_annual_burned_area_share_land",
@@ -23810,7 +24967,8 @@
    "f_min_fire_size",
    "f_coverage_change",
    "f_product_level",
-   "f_incomplete_year"
+   "f_incomplete_year",
+   "f_zero_no_detection"
   ]
  },
  {
@@ -24179,7 +25337,25 @@
   "level": "country",
   "period": "2026",
   "indicator": "burned_area_share_land",
-  "value": 0.00076511,
+  "value": 0.00081537,
+  "unit": "share",
+  "source_id": "K4",
+  "series_id": "effis_rda_annual_burned_area_share_land",
+  "quality": "measured",
+  "footnotes": [
+   "f_sensor_break",
+   "f_min_fire_size",
+   "f_coverage_change",
+   "f_product_level"
+  ]
+ },
+ {
+  "entity": "TUR",
+  "entity_name": "Tyrkia",
+  "level": "country",
+  "period": "2027",
+  "indicator": "burned_area_share_land",
+  "value": 0.0,
   "unit": "share",
   "source_id": "K4",
   "series_id": "effis_rda_annual_burned_area_share_land",
@@ -24189,7 +25365,8 @@
    "f_min_fire_size",
    "f_coverage_change",
    "f_product_level",
-   "f_incomplete_year"
+   "f_incomplete_year",
+   "f_zero_no_detection"
   ]
  },
  {
@@ -24554,7 +25731,7 @@
   "level": "country",
   "period": "2025",
   "indicator": "burned_area_share_land",
-  "value": 0.01053631,
+  "value": 0.01053622,
   "unit": "share",
   "source_id": "K4",
   "series_id": "effis_rda_annual_burned_area_share_land",
@@ -24572,7 +25749,25 @@
   "level": "country",
   "period": "2026",
   "indicator": "burned_area_share_land",
-  "value": 0.00761716,
+  "value": 0.00770482,
+  "unit": "share",
+  "source_id": "K4",
+  "series_id": "effis_rda_annual_burned_area_share_land",
+  "quality": "measured",
+  "footnotes": [
+   "f_sensor_break",
+   "f_min_fire_size",
+   "f_coverage_change",
+   "f_product_level"
+  ]
+ },
+ {
+  "entity": "UKR",
+  "entity_name": "Ukraina",
+  "level": "country",
+  "period": "2027",
+  "indicator": "burned_area_share_land",
+  "value": 0.0,
   "unit": "share",
   "source_id": "K4",
   "series_id": "effis_rda_annual_burned_area_share_land",
@@ -24582,7 +25777,8 @@
    "f_min_fire_size",
    "f_coverage_change",
    "f_product_level",
-   "f_incomplete_year"
+   "f_incomplete_year",
+   "f_zero_no_detection"
   ]
  },
  {
@@ -24955,7 +26151,25 @@
   "level": "country",
   "period": "2026",
   "indicator": "burned_area_share_land",
-  "value": 0.00385313,
+  "value": 0.00456354,
+  "unit": "share",
+  "source_id": "K4",
+  "series_id": "effis_rda_annual_burned_area_share_land",
+  "quality": "measured",
+  "footnotes": [
+   "f_sensor_break",
+   "f_min_fire_size",
+   "f_coverage_change",
+   "f_product_level"
+  ]
+ },
+ {
+  "entity": "XKX",
+  "entity_name": "Kosovo",
+  "level": "country",
+  "period": "2027",
+  "indicator": "burned_area_share_land",
+  "value": 0.0,
   "unit": "share",
   "source_id": "K4",
   "series_id": "effis_rda_annual_burned_area_share_land",
@@ -24965,7 +26179,8 @@
    "f_min_fire_size",
    "f_coverage_change",
    "f_product_level",
-   "f_incomplete_year"
+   "f_incomplete_year",
+   "f_zero_no_detection"
   ]
  },
  {
@@ -25364,6 +26579,25 @@
    "f_min_fire_size",
    "f_coverage_change",
    "f_product_level",
+   "f_zero_no_detection"
+  ]
+ },
+ {
+  "entity": "YEM",
+  "entity_name": "Jemen",
+  "level": "country",
+  "period": "2027",
+  "indicator": "burned_area_share_land",
+  "value": 0.0,
+  "unit": "share",
+  "source_id": "K4",
+  "series_id": "effis_rda_annual_burned_area_share_land",
+  "quality": "measured",
+  "footnotes": [
+   "f_sensor_break",
+   "f_min_fire_size",
+   "f_coverage_change",
+   "f_product_level",
    "f_incomplete_year",
    "f_zero_no_detection"
   ]
@@ -25635,7 +26869,6 @@
    "f_sensor_break",
    "f_min_fire_size",
    "f_product_level",
-   "f_incomplete_year",
    "f_zero_no_detection"
   ]
  },
@@ -25891,8 +27124,7 @@
   "footnotes": [
    "f_sensor_break",
    "f_min_fire_size",
-   "f_product_level",
-   "f_incomplete_year"
+   "f_product_level"
   ]
  },
  {
@@ -26139,7 +27371,7 @@
   "level": "country",
   "period": "2026",
   "indicator": "burned_area_share_land",
-  "value": 0.14038409,
+  "value": 0.15053527,
   "unit": "share",
   "source_id": "K1",
   "series_id": "owid_annual_area_burnt_share_land",
@@ -26147,8 +27379,7 @@
   "footnotes": [
    "f_sensor_break",
    "f_min_fire_size",
-   "f_product_level",
-   "f_incomplete_year"
+   "f_product_level"
   ]
  },
  {
@@ -26418,7 +27649,6 @@
    "f_sensor_break",
    "f_min_fire_size",
    "f_product_level",
-   "f_incomplete_year",
    "f_zero_no_detection"
   ]
  },
@@ -26689,7 +27919,6 @@
    "f_sensor_break",
    "f_min_fire_size",
    "f_product_level",
-   "f_incomplete_year",
    "f_zero_no_detection"
   ]
  },
@@ -26937,7 +28166,7 @@
   "level": "country",
   "period": "2026",
   "indicator": "burned_area_share_land",
-  "value": 0.01184875,
+  "value": 0.01349938,
   "unit": "share",
   "source_id": "K1",
   "series_id": "owid_annual_area_burnt_share_land",
@@ -26945,8 +28174,7 @@
   "footnotes": [
    "f_sensor_break",
    "f_min_fire_size",
-   "f_product_level",
-   "f_incomplete_year"
+   "f_product_level"
   ]
  },
  {
@@ -27216,7 +28444,6 @@
    "f_sensor_break",
    "f_min_fire_size",
    "f_product_level",
-   "f_incomplete_year",
    "f_zero_no_detection"
   ]
  },
@@ -27476,7 +28703,6 @@
    "f_sensor_break",
    "f_min_fire_size",
    "f_product_level",
-   "f_incomplete_year",
    "f_zero_no_detection"
   ]
  },
@@ -27724,7 +28950,7 @@
   "level": "country",
   "period": "2026",
   "indicator": "burned_area_share_land",
-  "value": 0.00320891,
+  "value": 0.00426554,
   "unit": "share",
   "source_id": "K1",
   "series_id": "owid_annual_area_burnt_share_land",
@@ -27732,8 +28958,7 @@
   "footnotes": [
    "f_sensor_break",
    "f_min_fire_size",
-   "f_product_level",
-   "f_incomplete_year"
+   "f_product_level"
   ]
  },
  {
@@ -27980,7 +29205,7 @@
   "level": "country",
   "period": "2026",
   "indicator": "burned_area_share_land",
-  "value": 0.00030892,
+  "value": 0.00048689,
   "unit": "share",
   "source_id": "K1",
   "series_id": "owid_annual_area_burnt_share_land",
@@ -27988,8 +29213,7 @@
   "footnotes": [
    "f_sensor_break",
    "f_min_fire_size",
-   "f_product_level",
-   "f_incomplete_year"
+   "f_product_level"
   ]
  },
  {
@@ -28259,7 +29483,6 @@
    "f_sensor_break",
    "f_min_fire_size",
    "f_product_level",
-   "f_incomplete_year",
    "f_zero_no_detection"
   ]
  },
@@ -28530,7 +29753,6 @@
    "f_sensor_break",
    "f_min_fire_size",
    "f_product_level",
-   "f_incomplete_year",
    "f_zero_no_detection"
   ]
  },
@@ -28796,7 +30018,6 @@
    "f_sensor_break",
    "f_min_fire_size",
    "f_product_level",
-   "f_incomplete_year",
    "f_zero_no_detection"
   ]
  },
@@ -29044,7 +30265,7 @@
   "level": "country",
   "period": "2026",
   "indicator": "burned_area_share_land",
-  "value": 0.02040695,
+  "value": 0.03214362,
   "unit": "share",
   "source_id": "K1",
   "series_id": "owid_annual_area_burnt_share_land",
@@ -29052,8 +30273,7 @@
   "footnotes": [
    "f_sensor_break",
    "f_min_fire_size",
-   "f_product_level",
-   "f_incomplete_year"
+   "f_product_level"
   ]
  },
  {
@@ -29310,8 +30530,7 @@
   "footnotes": [
    "f_sensor_break",
    "f_min_fire_size",
-   "f_product_level",
-   "f_incomplete_year"
+   "f_product_level"
   ]
  },
  {
@@ -29558,7 +30777,7 @@
   "level": "country",
   "period": "2026",
   "indicator": "burned_area_share_land",
-  "value": 0.00201491,
+  "value": 0.00213226,
   "unit": "share",
   "source_id": "K1",
   "series_id": "owid_annual_area_burnt_share_land",
@@ -29566,8 +30785,7 @@
   "footnotes": [
    "f_sensor_break",
    "f_min_fire_size",
-   "f_product_level",
-   "f_incomplete_year"
+   "f_product_level"
   ]
  },
  {
@@ -29814,7 +31032,7 @@
   "level": "country",
   "period": "2026",
   "indicator": "burned_area_share_land",
-  "value": 0.00651882,
+  "value": 0.00675886,
   "unit": "share",
   "source_id": "K1",
   "series_id": "owid_annual_area_burnt_share_land",
@@ -29822,8 +31040,7 @@
   "footnotes": [
    "f_sensor_break",
    "f_min_fire_size",
-   "f_product_level",
-   "f_incomplete_year"
+   "f_product_level"
   ]
  },
  {
@@ -30081,8 +31298,7 @@
   "footnotes": [
    "f_sensor_break",
    "f_min_fire_size",
-   "f_product_level",
-   "f_incomplete_year"
+   "f_product_level"
   ]
  },
  {
@@ -30329,7 +31545,7 @@
   "level": "country",
   "period": "2026",
   "indicator": "burned_area_share_land",
-  "value": 0.02945504,
+  "value": 0.04896445,
   "unit": "share",
   "source_id": "K1",
   "series_id": "owid_annual_area_burnt_share_land",
@@ -30337,8 +31553,7 @@
   "footnotes": [
    "f_sensor_break",
    "f_min_fire_size",
-   "f_product_level",
-   "f_incomplete_year"
+   "f_product_level"
   ]
  },
  {
@@ -30608,7 +31823,6 @@
    "f_sensor_break",
    "f_min_fire_size",
    "f_product_level",
-   "f_incomplete_year",
    "f_zero_no_detection"
   ]
  },
@@ -30856,7 +32070,7 @@
   "level": "country",
   "period": "2026",
   "indicator": "burned_area_share_land",
-  "value": 0.02023646,
+  "value": 0.0555953,
   "unit": "share",
   "source_id": "K1",
   "series_id": "owid_annual_area_burnt_share_land",
@@ -30864,8 +32078,7 @@
   "footnotes": [
    "f_sensor_break",
    "f_min_fire_size",
-   "f_product_level",
-   "f_incomplete_year"
+   "f_product_level"
   ]
  },
  {
@@ -31112,7 +32325,7 @@
   "level": "country",
   "period": "2026",
   "indicator": "burned_area_share_land",
-  "value": 0.01049299,
+  "value": 0.01068465,
   "unit": "share",
   "source_id": "K1",
   "series_id": "owid_annual_area_burnt_share_land",
@@ -31120,8 +32333,7 @@
   "footnotes": [
    "f_sensor_break",
    "f_min_fire_size",
-   "f_product_level",
-   "f_incomplete_year"
+   "f_product_level"
   ]
  },
  {
@@ -31368,7 +32580,7 @@
   "level": "country",
   "period": "2026",
   "indicator": "burned_area_share_land",
-  "value": 0.00109667,
+  "value": 0.00138965,
   "unit": "share",
   "source_id": "K1",
   "series_id": "owid_annual_area_burnt_share_land",
@@ -31376,8 +32588,7 @@
   "footnotes": [
    "f_sensor_break",
    "f_min_fire_size",
-   "f_product_level",
-   "f_incomplete_year"
+   "f_product_level"
   ]
  },
  {
@@ -31647,7 +32858,6 @@
    "f_sensor_break",
    "f_min_fire_size",
    "f_product_level",
-   "f_incomplete_year",
    "f_zero_no_detection"
   ]
  },
@@ -31903,8 +33113,7 @@
   "footnotes": [
    "f_sensor_break",
    "f_min_fire_size",
-   "f_product_level",
-   "f_incomplete_year"
+   "f_product_level"
   ]
  },
  {
@@ -32151,7 +33360,7 @@
   "level": "country",
   "period": "2026",
   "indicator": "burned_area_share_land",
-  "value": 0.01744339,
+  "value": 0.0179513,
   "unit": "share",
   "source_id": "K1",
   "series_id": "owid_annual_area_burnt_share_land",
@@ -32159,8 +33368,7 @@
   "footnotes": [
    "f_sensor_break",
    "f_min_fire_size",
-   "f_product_level",
-   "f_incomplete_year"
+   "f_product_level"
   ]
  },
  {
@@ -32430,7 +33638,6 @@
    "f_sensor_break",
    "f_min_fire_size",
    "f_product_level",
-   "f_incomplete_year",
    "f_zero_no_detection"
   ]
  },
@@ -32686,8 +33893,7 @@
   "footnotes": [
    "f_sensor_break",
    "f_min_fire_size",
-   "f_product_level",
-   "f_incomplete_year"
+   "f_product_level"
   ]
  },
  {
@@ -32934,7 +34140,7 @@
   "level": "country",
   "period": "2026",
   "indicator": "burned_area_share_land",
-  "value": 0.01839788,
+  "value": 0.01868036,
   "unit": "share",
   "source_id": "K1",
   "series_id": "owid_annual_area_burnt_share_land",
@@ -32942,8 +34148,7 @@
   "footnotes": [
    "f_sensor_break",
    "f_min_fire_size",
-   "f_product_level",
-   "f_incomplete_year"
+   "f_product_level"
   ]
  },
  {
@@ -33213,7 +34418,6 @@
    "f_sensor_break",
    "f_min_fire_size",
    "f_product_level",
-   "f_incomplete_year",
    "f_zero_no_detection"
   ]
  },
@@ -33461,7 +34665,7 @@
   "level": "country",
   "period": "2026",
   "indicator": "burned_area_share_land",
-  "value": 0.00958403,
+  "value": 0.0181264,
   "unit": "share",
   "source_id": "K1",
   "series_id": "owid_annual_area_burnt_share_land",
@@ -33469,8 +34673,7 @@
   "footnotes": [
    "f_sensor_break",
    "f_min_fire_size",
-   "f_product_level",
-   "f_incomplete_year"
+   "f_product_level"
   ]
  },
  {
@@ -33717,7 +34920,7 @@
   "level": "country",
   "period": "2026",
   "indicator": "burned_area_share_land",
-  "value": 0.00864716,
+  "value": 0.01713195,
   "unit": "share",
   "source_id": "K1",
   "series_id": "owid_annual_area_burnt_share_land",
@@ -33725,8 +34928,7 @@
   "footnotes": [
    "f_sensor_break",
    "f_min_fire_size",
-   "f_product_level",
-   "f_incomplete_year"
+   "f_product_level"
   ]
  },
  {
@@ -33992,8 +35194,7 @@
   "footnotes": [
    "f_sensor_break",
    "f_min_fire_size",
-   "f_product_level",
-   "f_incomplete_year"
+   "f_product_level"
   ]
  },
  {
@@ -34249,8 +35450,7 @@
   "footnotes": [
    "f_sensor_break",
    "f_min_fire_size",
-   "f_product_level",
-   "f_incomplete_year"
+   "f_product_level"
   ]
  },
  {
@@ -34497,7 +35697,7 @@
   "level": "country",
   "period": "2026",
   "indicator": "burned_area_share_land",
-  "value": 0.00168051,
+  "value": 0.00231132,
   "unit": "share",
   "source_id": "K1",
   "series_id": "owid_annual_area_burnt_share_land",
@@ -34505,8 +35705,7 @@
   "footnotes": [
    "f_sensor_break",
    "f_min_fire_size",
-   "f_product_level",
-   "f_incomplete_year"
+   "f_product_level"
   ]
  },
  {
@@ -34776,7 +35975,6 @@
    "f_sensor_break",
    "f_min_fire_size",
    "f_product_level",
-   "f_incomplete_year",
    "f_zero_no_detection"
   ]
  },
@@ -35024,7 +36222,7 @@
   "level": "country",
   "period": "2026",
   "indicator": "burned_area_share_land",
-  "value": 0.00833326,
+  "value": 0.02563477,
   "unit": "share",
   "source_id": "K1",
   "series_id": "owid_annual_area_burnt_share_land",
@@ -35032,8 +36230,7 @@
   "footnotes": [
    "f_sensor_break",
    "f_min_fire_size",
-   "f_product_level",
-   "f_incomplete_year"
+   "f_product_level"
   ]
  },
  {
@@ -35280,7 +36477,7 @@
   "level": "country",
   "period": "2026",
   "indicator": "burned_area_share_land",
-  "value": 0.09696615,
+  "value": 0.12429562,
   "unit": "share",
   "source_id": "K1",
   "series_id": "owid_annual_area_burnt_share_land",
@@ -35288,8 +36485,7 @@
   "footnotes": [
    "f_sensor_break",
    "f_min_fire_size",
-   "f_product_level",
-   "f_incomplete_year"
+   "f_product_level"
   ]
  },
  {
@@ -35536,7 +36732,7 @@
   "level": "country",
   "period": "2026",
   "indicator": "burned_area_share_land",
-  "value": 0.00264172,
+  "value": 0.00273784,
   "unit": "share",
   "source_id": "K1",
   "series_id": "owid_annual_area_burnt_share_land",
@@ -35544,8 +36740,7 @@
   "footnotes": [
    "f_sensor_break",
    "f_min_fire_size",
-   "f_product_level",
-   "f_incomplete_year"
+   "f_product_level"
   ]
  },
  {
@@ -35815,7 +37010,6 @@
    "f_sensor_break",
    "f_min_fire_size",
    "f_product_level",
-   "f_incomplete_year",
    "f_zero_no_detection"
   ]
  },
@@ -36076,8 +37270,7 @@
   "footnotes": [
    "f_sensor_break",
    "f_min_fire_size",
-   "f_product_level",
-   "f_incomplete_year"
+   "f_product_level"
   ]
  },
  {
@@ -36324,7 +37517,7 @@
   "level": "country",
   "period": "2026",
   "indicator": "burned_area_share_land",
-  "value": 0.00423155,
+  "value": 0.00435239,
   "unit": "share",
   "source_id": "K1",
   "series_id": "owid_annual_area_burnt_share_land",
@@ -36332,8 +37525,7 @@
   "footnotes": [
    "f_sensor_break",
    "f_min_fire_size",
-   "f_product_level",
-   "f_incomplete_year"
+   "f_product_level"
   ]
  },
  {
@@ -36580,7 +37772,7 @@
   "level": "country",
   "period": "2026",
   "indicator": "burned_area_share_land",
-  "value": 0.00246834,
+  "value": 0.00341032,
   "unit": "share",
   "source_id": "K1",
   "series_id": "owid_annual_area_burnt_share_land",
@@ -36588,8 +37780,7 @@
   "footnotes": [
    "f_sensor_break",
    "f_min_fire_size",
-   "f_product_level",
-   "f_incomplete_year"
+   "f_product_level"
   ]
  },
  {
@@ -36836,7 +38027,7 @@
   "level": "country",
   "period": "2026",
   "indicator": "burned_area_share_land",
-  "value": 0.0140209,
+  "value": 0.01794351,
   "unit": "share",
   "source_id": "K1",
   "series_id": "owid_annual_area_burnt_share_land",
@@ -36844,8 +38035,7 @@
   "footnotes": [
    "f_sensor_break",
    "f_min_fire_size",
-   "f_product_level",
-   "f_incomplete_year"
+   "f_product_level"
   ]
  },
  {
@@ -37092,7 +38282,7 @@
   "level": "country",
   "period": "2026",
   "indicator": "burned_area_share_land",
-  "value": 0.03080793,
+  "value": 0.03865731,
   "unit": "share",
   "source_id": "K1",
   "series_id": "owid_annual_area_burnt_share_land",
@@ -37100,8 +38290,7 @@
   "footnotes": [
    "f_sensor_break",
    "f_min_fire_size",
-   "f_product_level",
-   "f_incomplete_year"
+   "f_product_level"
   ]
  },
  {
@@ -37348,7 +38537,7 @@
   "level": "country",
   "period": "2026",
   "indicator": "burned_area_share_land",
-  "value": 0.09480002,
+  "value": 0.09699045,
   "unit": "share",
   "source_id": "K1",
   "series_id": "owid_annual_area_burnt_share_land",
@@ -37356,8 +38545,7 @@
   "footnotes": [
    "f_sensor_break",
    "f_min_fire_size",
-   "f_product_level",
-   "f_incomplete_year"
+   "f_product_level"
   ]
  },
  {
@@ -37604,7 +38792,7 @@
   "level": "country",
   "period": "2026",
   "indicator": "burned_area_share_land",
-  "value": 0.02993959,
+  "value": 0.0306882,
   "unit": "share",
   "source_id": "K1",
   "series_id": "owid_annual_area_burnt_share_land",
@@ -37612,8 +38800,7 @@
   "footnotes": [
    "f_sensor_break",
    "f_min_fire_size",
-   "f_product_level",
-   "f_incomplete_year"
+   "f_product_level"
   ]
  },
  {
@@ -37883,7 +39070,6 @@
    "f_sensor_break",
    "f_min_fire_size",
    "f_product_level",
-   "f_incomplete_year",
    "f_zero_no_detection"
   ]
  },
@@ -38131,7 +39317,7 @@
   "level": "country",
   "period": "2026",
   "indicator": "burned_area_share_land",
-  "value": 0.00881725,
+  "value": 0.00975333,
   "unit": "share",
   "source_id": "K1",
   "series_id": "owid_annual_area_burnt_share_land",
@@ -38139,8 +39325,7 @@
   "footnotes": [
    "f_sensor_break",
    "f_min_fire_size",
-   "f_product_level",
-   "f_incomplete_year"
+   "f_product_level"
   ]
  },
  {
@@ -38395,8 +39580,7 @@
   "footnotes": [
    "f_sensor_break",
    "f_min_fire_size",
-   "f_product_level",
-   "f_incomplete_year"
+   "f_product_level"
   ]
  },
  {
@@ -38658,8 +39842,7 @@
   "footnotes": [
    "f_sensor_break",
    "f_min_fire_size",
-   "f_product_level",
-   "f_incomplete_year"
+   "f_product_level"
   ]
  },
  {
@@ -38906,7 +40089,7 @@
   "level": "country",
   "period": "2026",
   "indicator": "burned_area_share_land",
-  "value": 0.01908781,
+  "value": 0.01924299,
   "unit": "share",
   "source_id": "K1",
   "series_id": "owid_annual_area_burnt_share_land",
@@ -38914,8 +40097,7 @@
   "footnotes": [
    "f_sensor_break",
    "f_min_fire_size",
-   "f_product_level",
-   "f_incomplete_year"
+   "f_product_level"
   ]
  },
  {
@@ -39162,7 +40344,7 @@
   "level": "country",
   "period": "2026",
   "indicator": "burned_area_share_land",
-  "value": 0.02029622,
+  "value": 0.02040022,
   "unit": "share",
   "source_id": "K1",
   "series_id": "owid_annual_area_burnt_share_land",
@@ -39170,8 +40352,7 @@
   "footnotes": [
    "f_sensor_break",
    "f_min_fire_size",
-   "f_product_level",
-   "f_incomplete_year"
+   "f_product_level"
   ]
  },
  {
@@ -39438,7 +40619,6 @@
    "f_sensor_break",
    "f_min_fire_size",
    "f_product_level",
-   "f_incomplete_year",
    "f_zero_no_detection"
   ]
  },
@@ -39709,7 +40889,6 @@
    "f_sensor_break",
    "f_min_fire_size",
    "f_product_level",
-   "f_incomplete_year",
    "f_zero_no_detection"
   ]
  },
@@ -39979,7 +41158,6 @@
    "f_sensor_break",
    "f_min_fire_size",
    "f_product_level",
-   "f_incomplete_year",
    "f_zero_no_detection"
   ]
  },
@@ -40227,7 +41405,7 @@
   "level": "country",
   "period": "2026",
   "indicator": "burned_area_share_land",
-  "value": 0.0,
+  "value": 0.00030855,
   "unit": "share",
   "source_id": "K1",
   "series_id": "owid_annual_area_burnt_share_land",
@@ -40235,9 +41413,7 @@
   "footnotes": [
    "f_sensor_break",
    "f_min_fire_size",
-   "f_product_level",
-   "f_incomplete_year",
-   "f_zero_no_detection"
+   "f_product_level"
   ]
  },
  {
@@ -40493,8 +41669,7 @@
   "footnotes": [
    "f_sensor_break",
    "f_min_fire_size",
-   "f_product_level",
-   "f_incomplete_year"
+   "f_product_level"
   ]
  },
  {
@@ -40741,7 +41916,7 @@
   "level": "country",
   "period": "2026",
   "indicator": "burned_area_share_land",
-  "value": 0.00023899,
+  "value": 0.00024741,
   "unit": "share",
   "source_id": "K1",
   "series_id": "owid_annual_area_burnt_share_land",
@@ -40749,8 +41924,7 @@
   "footnotes": [
    "f_sensor_break",
    "f_min_fire_size",
-   "f_product_level",
-   "f_incomplete_year"
+   "f_product_level"
   ]
  },
  {
@@ -41012,8 +42186,7 @@
   "footnotes": [
    "f_sensor_break",
    "f_min_fire_size",
-   "f_product_level",
-   "f_incomplete_year"
+   "f_product_level"
   ]
  },
  {
@@ -41278,7 +42451,6 @@
    "f_sensor_break",
    "f_min_fire_size",
    "f_product_level",
-   "f_incomplete_year",
    "f_zero_no_detection"
   ]
  },
@@ -41536,8 +42708,7 @@
   "footnotes": [
    "f_sensor_break",
    "f_min_fire_size",
-   "f_product_level",
-   "f_incomplete_year"
+   "f_product_level"
   ]
  },
  {
@@ -41784,7 +42955,7 @@
   "level": "country",
   "period": "2026",
   "indicator": "burned_area_share_land",
-  "value": 0.00684784,
+  "value": 0.00691617,
   "unit": "share",
   "source_id": "K1",
   "series_id": "owid_annual_area_burnt_share_land",
@@ -41792,8 +42963,7 @@
   "footnotes": [
    "f_sensor_break",
    "f_min_fire_size",
-   "f_product_level",
-   "f_incomplete_year"
+   "f_product_level"
   ]
  },
  {
@@ -42040,7 +43210,7 @@
   "level": "country",
   "period": "2026",
   "indicator": "burned_area_share_land",
-  "value": 0.00090895,
+  "value": 0.00092266,
   "unit": "share",
   "source_id": "K1",
   "series_id": "owid_annual_area_burnt_share_land",
@@ -42048,8 +43218,7 @@
   "footnotes": [
    "f_sensor_break",
    "f_min_fire_size",
-   "f_product_level",
-   "f_incomplete_year"
+   "f_product_level"
   ]
  },
  {
@@ -42296,7 +43465,7 @@
   "level": "country",
   "period": "2026",
   "indicator": "burned_area_share_land",
-  "value": 0.00196604,
+  "value": 0.00241963,
   "unit": "share",
   "source_id": "K1",
   "series_id": "owid_annual_area_burnt_share_land",
@@ -42304,8 +43473,7 @@
   "footnotes": [
    "f_sensor_break",
    "f_min_fire_size",
-   "f_product_level",
-   "f_incomplete_year"
+   "f_product_level"
   ]
  },
  {
@@ -42552,7 +43720,7 @@
   "level": "country",
   "period": "2026",
   "indicator": "burned_area_share_land",
-  "value": 6.197e-05,
+  "value": 7.08e-05,
   "unit": "share",
   "source_id": "K1",
   "series_id": "owid_annual_area_burnt_share_land",
@@ -42560,8 +43728,7 @@
   "footnotes": [
    "f_sensor_break",
    "f_min_fire_size",
-   "f_product_level",
-   "f_incomplete_year"
+   "f_product_level"
   ]
  },
  {
@@ -42808,7 +43975,7 @@
   "level": "country",
   "period": "2026",
   "indicator": "burned_area_share_land",
-  "value": 0.00083621,
+  "value": 0.00086418,
   "unit": "share",
   "source_id": "K1",
   "series_id": "owid_annual_area_burnt_share_land",
@@ -42816,8 +43983,7 @@
   "footnotes": [
    "f_sensor_break",
    "f_min_fire_size",
-   "f_product_level",
-   "f_incomplete_year"
+   "f_product_level"
   ]
  },
  {
@@ -43085,7 +44251,6 @@
    "f_sensor_break",
    "f_min_fire_size",
    "f_product_level",
-   "f_incomplete_year",
    "f_zero_no_detection"
   ]
  },
@@ -43333,7 +44498,7 @@
   "level": "country",
   "period": "2026",
   "indicator": "burned_area_share_land",
-  "value": 0.00493992,
+  "value": 0.00519098,
   "unit": "share",
   "source_id": "K1",
   "series_id": "owid_annual_area_burnt_share_land",
@@ -43341,8 +44506,7 @@
   "footnotes": [
    "f_sensor_break",
    "f_min_fire_size",
-   "f_product_level",
-   "f_incomplete_year"
+   "f_product_level"
   ]
  },
  {
@@ -43604,7 +44768,6 @@
    "f_sensor_break",
    "f_min_fire_size",
    "f_product_level",
-   "f_incomplete_year",
    "f_zero_no_detection"
   ]
  },
@@ -43852,7 +45015,7 @@
   "level": "country",
   "period": "2026",
   "indicator": "burned_area_share_land",
-  "value": 0.01758732,
+  "value": 0.02232514,
   "unit": "share",
   "source_id": "K1",
   "series_id": "owid_annual_area_burnt_share_land",
@@ -43860,8 +45023,7 @@
   "footnotes": [
    "f_sensor_break",
    "f_min_fire_size",
-   "f_product_level",
-   "f_incomplete_year"
+   "f_product_level"
   ]
  },
  {
@@ -44116,8 +45278,7 @@
   "footnotes": [
    "f_sensor_break",
    "f_min_fire_size",
-   "f_product_level",
-   "f_incomplete_year"
+   "f_product_level"
   ]
  },
  {
@@ -44364,7 +45525,7 @@
   "level": "country",
   "period": "2026",
   "indicator": "burned_area_share_land",
-  "value": 0.00693602,
+  "value": 0.03233231,
   "unit": "share",
   "source_id": "K1",
   "series_id": "owid_annual_area_burnt_share_land",
@@ -44372,8 +45533,7 @@
   "footnotes": [
    "f_sensor_break",
    "f_min_fire_size",
-   "f_product_level",
-   "f_incomplete_year"
+   "f_product_level"
   ]
  },
  {
@@ -44621,7 +45781,7 @@
   "level": "country",
   "period": "2026",
   "indicator": "burned_area_share_land",
-  "value": 0.0,
+  "value": 0.00013589,
   "unit": "share",
   "source_id": "K1",
   "series_id": "owid_annual_area_burnt_share_land",
@@ -44629,9 +45789,7 @@
   "footnotes": [
    "f_sensor_break",
    "f_min_fire_size",
-   "f_product_level",
-   "f_incomplete_year",
-   "f_zero_no_detection"
+   "f_product_level"
   ]
  },
  {
@@ -44878,7 +46036,7 @@
   "level": "country",
   "period": "2026",
   "indicator": "burned_area_share_land",
-  "value": 0.00198926,
+  "value": 0.00204332,
   "unit": "share",
   "source_id": "K1",
   "series_id": "owid_annual_area_burnt_share_land",
@@ -44886,8 +46044,7 @@
   "footnotes": [
    "f_sensor_break",
    "f_min_fire_size",
-   "f_product_level",
-   "f_incomplete_year"
+   "f_product_level"
   ]
  },
  {
@@ -45157,7 +46314,6 @@
    "f_sensor_break",
    "f_min_fire_size",
    "f_product_level",
-   "f_incomplete_year",
    "f_zero_no_detection"
   ]
  },
@@ -45427,7 +46583,6 @@
    "f_sensor_break",
    "f_min_fire_size",
    "f_product_level",
-   "f_incomplete_year",
    "f_zero_no_detection"
   ]
  },
@@ -45675,7 +46830,7 @@
   "level": "country",
   "period": "2026",
   "indicator": "burned_area_share_land",
-  "value": 0.0054064,
+  "value": 0.00564061,
   "unit": "share",
   "source_id": "K1",
   "series_id": "owid_annual_area_burnt_share_land",
@@ -45683,8 +46838,7 @@
   "footnotes": [
    "f_sensor_break",
    "f_min_fire_size",
-   "f_product_level",
-   "f_incomplete_year"
+   "f_product_level"
   ]
  },
  {
@@ -45931,7 +47085,7 @@
   "level": "country",
   "period": "2026",
   "indicator": "burned_area_share_land",
-  "value": 0.00116583,
+  "value": 0.00117082,
   "unit": "share",
   "source_id": "K1",
   "series_id": "owid_annual_area_burnt_share_land",
@@ -45939,8 +47093,7 @@
   "footnotes": [
    "f_sensor_break",
    "f_min_fire_size",
-   "f_product_level",
-   "f_incomplete_year"
+   "f_product_level"
   ]
  },
  {
@@ -46187,7 +47340,7 @@
   "level": "country",
   "period": "2026",
   "indicator": "burned_area_share_land",
-  "value": 0.00197431,
+  "value": 0.00199821,
   "unit": "share",
   "source_id": "K1",
   "series_id": "owid_annual_area_burnt_share_land",
@@ -46195,8 +47348,7 @@
   "footnotes": [
    "f_sensor_break",
    "f_min_fire_size",
-   "f_product_level",
-   "f_incomplete_year"
+   "f_product_level"
   ]
  },
  {
@@ -46466,7 +47618,6 @@
    "f_sensor_break",
    "f_min_fire_size",
    "f_product_level",
-   "f_incomplete_year",
    "f_zero_no_detection"
   ]
  },
@@ -46714,7 +47865,7 @@
   "level": "country",
   "period": "2026",
   "indicator": "burned_area_share_land",
-  "value": 0.07358391,
+  "value": 0.09278965,
   "unit": "share",
   "source_id": "K1",
   "series_id": "owid_annual_area_burnt_share_land",
@@ -46722,8 +47873,7 @@
   "footnotes": [
    "f_sensor_break",
    "f_min_fire_size",
-   "f_product_level",
-   "f_incomplete_year"
+   "f_product_level"
   ]
  },
  {
@@ -46993,7 +48143,6 @@
    "f_sensor_break",
    "f_min_fire_size",
    "f_product_level",
-   "f_incomplete_year",
    "f_zero_no_detection"
   ]
  },
@@ -47241,7 +48390,7 @@
   "level": "country",
   "period": "2026",
   "indicator": "burned_area_share_land",
-  "value": 0.13253666,
+  "value": 0.14015124,
   "unit": "share",
   "source_id": "K1",
   "series_id": "owid_annual_area_burnt_share_land",
@@ -47249,8 +48398,7 @@
   "footnotes": [
    "f_sensor_break",
    "f_min_fire_size",
-   "f_product_level",
-   "f_incomplete_year"
+   "f_product_level"
   ]
  },
  {
@@ -47516,8 +48664,7 @@
   "footnotes": [
    "f_sensor_break",
    "f_min_fire_size",
-   "f_product_level",
-   "f_incomplete_year"
+   "f_product_level"
   ]
  },
  {
@@ -47764,7 +48911,7 @@
   "level": "country",
   "period": "2026",
   "indicator": "burned_area_share_land",
-  "value": 0.09265515,
+  "value": 0.09789395,
   "unit": "share",
   "source_id": "K1",
   "series_id": "owid_annual_area_burnt_share_land",
@@ -47772,8 +48919,7 @@
   "footnotes": [
    "f_sensor_break",
    "f_min_fire_size",
-   "f_product_level",
-   "f_incomplete_year"
+   "f_product_level"
   ]
  },
  {
@@ -48020,7 +49166,7 @@
   "level": "country",
   "period": "2026",
   "indicator": "burned_area_share_land",
-  "value": 0.06022856,
+  "value": 0.06087606,
   "unit": "share",
   "source_id": "K1",
   "series_id": "owid_annual_area_burnt_share_land",
@@ -48028,8 +49174,7 @@
   "footnotes": [
    "f_sensor_break",
    "f_min_fire_size",
-   "f_product_level",
-   "f_incomplete_year"
+   "f_product_level"
   ]
  },
  {
@@ -48284,8 +49429,7 @@
   "footnotes": [
    "f_sensor_break",
    "f_min_fire_size",
-   "f_product_level",
-   "f_incomplete_year"
+   "f_product_level"
   ]
  },
  {
@@ -48532,7 +49676,7 @@
   "level": "country",
   "period": "2026",
   "indicator": "burned_area_share_land",
-  "value": 0.00221245,
+  "value": 0.00234358,
   "unit": "share",
   "source_id": "K1",
   "series_id": "owid_annual_area_burnt_share_land",
@@ -48540,8 +49684,7 @@
   "footnotes": [
    "f_sensor_break",
    "f_min_fire_size",
-   "f_product_level",
-   "f_incomplete_year"
+   "f_product_level"
   ]
  },
  {
@@ -48810,8 +49953,7 @@
   "footnotes": [
    "f_sensor_break",
    "f_min_fire_size",
-   "f_product_level",
-   "f_incomplete_year"
+   "f_product_level"
   ]
  },
  {
@@ -49073,8 +50215,7 @@
   "footnotes": [
    "f_sensor_break",
    "f_min_fire_size",
-   "f_product_level",
-   "f_incomplete_year"
+   "f_product_level"
   ]
  },
  {
@@ -49321,7 +50462,7 @@
   "level": "country",
   "period": "2026",
   "indicator": "burned_area_share_land",
-  "value": 0.0162479,
+  "value": 0.01670581,
   "unit": "share",
   "source_id": "K1",
   "series_id": "owid_annual_area_burnt_share_land",
@@ -49329,8 +50470,7 @@
   "footnotes": [
    "f_sensor_break",
    "f_min_fire_size",
-   "f_product_level",
-   "f_incomplete_year"
+   "f_product_level"
   ]
  },
  {
@@ -49577,7 +50717,7 @@
   "level": "country",
   "period": "2026",
   "indicator": "burned_area_share_land",
-  "value": 0.00045337,
+  "value": 0.00411877,
   "unit": "share",
   "source_id": "K1",
   "series_id": "owid_annual_area_burnt_share_land",
@@ -49585,8 +50725,7 @@
   "footnotes": [
    "f_sensor_break",
    "f_min_fire_size",
-   "f_product_level",
-   "f_incomplete_year"
+   "f_product_level"
   ]
  },
  {
@@ -49843,7 +50982,6 @@
    "f_sensor_break",
    "f_min_fire_size",
    "f_product_level",
-   "f_incomplete_year",
    "f_zero_no_detection"
   ]
  },
@@ -50091,7 +51229,7 @@
   "level": "country",
   "period": "2026",
   "indicator": "burned_area_share_land",
-  "value": 0.00244523,
+  "value": 0.01409838,
   "unit": "share",
   "source_id": "K1",
   "series_id": "owid_annual_area_burnt_share_land",
@@ -50099,8 +51237,7 @@
   "footnotes": [
    "f_sensor_break",
    "f_min_fire_size",
-   "f_product_level",
-   "f_incomplete_year"
+   "f_product_level"
   ]
  },
  {
@@ -50358,7 +51495,6 @@
    "f_sensor_break",
    "f_min_fire_size",
    "f_product_level",
-   "f_incomplete_year",
    "f_zero_no_detection"
   ]
  },
@@ -50629,7 +51765,6 @@
    "f_sensor_break",
    "f_min_fire_size",
    "f_product_level",
-   "f_incomplete_year",
    "f_zero_no_detection"
   ]
  },
@@ -50877,7 +52012,7 @@
   "level": "country",
   "period": "2026",
   "indicator": "burned_area_share_land",
-  "value": 0.02957773,
+  "value": 0.02988348,
   "unit": "share",
   "source_id": "K1",
   "series_id": "owid_annual_area_burnt_share_land",
@@ -50885,8 +52020,7 @@
   "footnotes": [
    "f_sensor_break",
    "f_min_fire_size",
-   "f_product_level",
-   "f_incomplete_year"
+   "f_product_level"
   ]
  },
  {
@@ -51133,7 +52267,7 @@
   "level": "country",
   "period": "2026",
   "indicator": "burned_area_share_land",
-  "value": 0.00154225,
+  "value": 0.00164553,
   "unit": "share",
   "source_id": "K1",
   "series_id": "owid_annual_area_burnt_share_land",
@@ -51141,8 +52275,7 @@
   "footnotes": [
    "f_sensor_break",
    "f_min_fire_size",
-   "f_product_level",
-   "f_incomplete_year"
+   "f_product_level"
   ]
  },
  {
@@ -51397,8 +52530,7 @@
   "footnotes": [
    "f_sensor_break",
    "f_min_fire_size",
-   "f_product_level",
-   "f_incomplete_year"
+   "f_product_level"
   ]
  },
  {
@@ -51645,7 +52777,7 @@
   "level": "country",
   "period": "2026",
   "indicator": "burned_area_share_land",
-  "value": 0.00068373,
+  "value": 0.00069879,
   "unit": "share",
   "source_id": "K1",
   "series_id": "owid_annual_area_burnt_share_land",
@@ -51653,8 +52785,7 @@
   "footnotes": [
    "f_sensor_break",
    "f_min_fire_size",
-   "f_product_level",
-   "f_incomplete_year"
+   "f_product_level"
   ]
  },
  {
@@ -51901,7 +53032,7 @@
   "level": "country",
   "period": "2026",
   "indicator": "burned_area_share_land",
-  "value": 0.02680452,
+  "value": 0.04787694,
   "unit": "share",
   "source_id": "K1",
   "series_id": "owid_annual_area_burnt_share_land",
@@ -51909,8 +53040,7 @@
   "footnotes": [
    "f_sensor_break",
    "f_min_fire_size",
-   "f_product_level",
-   "f_incomplete_year"
+   "f_product_level"
   ]
  },
  {
@@ -52180,7 +53310,6 @@
    "f_sensor_break",
    "f_min_fire_size",
    "f_product_level",
-   "f_incomplete_year",
    "f_zero_no_detection"
   ]
  },
@@ -52428,7 +53557,7 @@
   "level": "country",
   "period": "2026",
   "indicator": "burned_area_share_land",
-  "value": 0.01279843,
+  "value": 0.01387966,
   "unit": "share",
   "source_id": "K1",
   "series_id": "owid_annual_area_burnt_share_land",
@@ -52436,8 +53565,7 @@
   "footnotes": [
    "f_sensor_break",
    "f_min_fire_size",
-   "f_product_level",
-   "f_incomplete_year"
+   "f_product_level"
   ]
  },
  {
@@ -52707,7 +53835,6 @@
    "f_sensor_break",
    "f_min_fire_size",
    "f_product_level",
-   "f_incomplete_year",
    "f_zero_no_detection"
   ]
  },
@@ -52963,8 +54090,7 @@
   "footnotes": [
    "f_sensor_break",
    "f_min_fire_size",
-   "f_product_level",
-   "f_incomplete_year"
+   "f_product_level"
   ]
  },
  {
@@ -53211,7 +54337,7 @@
   "level": "country",
   "period": "2026",
   "indicator": "burned_area_share_land",
-  "value": 0.00088739,
+  "value": 0.00103478,
   "unit": "share",
   "source_id": "K1",
   "series_id": "owid_annual_area_burnt_share_land",
@@ -53219,8 +54345,7 @@
   "footnotes": [
    "f_sensor_break",
    "f_min_fire_size",
-   "f_product_level",
-   "f_incomplete_year"
+   "f_product_level"
   ]
  },
  {
@@ -53467,7 +54592,7 @@
   "level": "country",
   "period": "2026",
   "indicator": "burned_area_share_land",
-  "value": 0.00225216,
+  "value": 0.00300138,
   "unit": "share",
   "source_id": "K1",
   "series_id": "owid_annual_area_burnt_share_land",
@@ -53475,8 +54600,7 @@
   "footnotes": [
    "f_sensor_break",
    "f_min_fire_size",
-   "f_product_level",
-   "f_incomplete_year"
+   "f_product_level"
   ]
  },
  {
@@ -53733,7 +54857,6 @@
    "f_sensor_break",
    "f_min_fire_size",
    "f_product_level",
-   "f_incomplete_year",
    "f_zero_no_detection"
   ]
  },
@@ -53981,7 +55104,7 @@
   "level": "country",
   "period": "2026",
   "indicator": "burned_area_share_land",
-  "value": 0.00036664,
+  "value": 0.00072695,
   "unit": "share",
   "source_id": "K1",
   "series_id": "owid_annual_area_burnt_share_land",
@@ -53989,8 +55112,7 @@
   "footnotes": [
    "f_sensor_break",
    "f_min_fire_size",
-   "f_product_level",
-   "f_incomplete_year"
+   "f_product_level"
   ]
  },
  {
@@ -54237,7 +55359,7 @@
   "level": "country",
   "period": "2026",
   "indicator": "burned_area_share_land",
-  "value": 0.00454067,
+  "value": 0.00477481,
   "unit": "share",
   "source_id": "K1",
   "series_id": "owid_annual_area_burnt_share_land",
@@ -54245,8 +55367,7 @@
   "footnotes": [
    "f_sensor_break",
    "f_min_fire_size",
-   "f_product_level",
-   "f_incomplete_year"
+   "f_product_level"
   ]
  },
  {
@@ -54493,7 +55614,7 @@
   "level": "country",
   "period": "2026",
   "indicator": "burned_area_share_land",
-  "value": 0.00537945,
+  "value": 0.00551859,
   "unit": "share",
   "source_id": "K1",
   "series_id": "owid_annual_area_burnt_share_land",
@@ -54501,8 +55622,7 @@
   "footnotes": [
    "f_sensor_break",
    "f_min_fire_size",
-   "f_product_level",
-   "f_incomplete_year"
+   "f_product_level"
   ]
  },
  {
@@ -54772,7 +55892,6 @@
    "f_sensor_break",
    "f_min_fire_size",
    "f_product_level",
-   "f_incomplete_year",
    "f_zero_no_detection"
   ]
  },
@@ -55022,7 +56141,7 @@
   "level": "country",
   "period": "2026",
   "indicator": "burned_area_share_land",
-  "value": 2.991e-05,
+  "value": 3.069e-05,
   "unit": "share",
   "source_id": "K1",
   "series_id": "owid_annual_area_burnt_share_land",
@@ -55030,8 +56149,7 @@
   "footnotes": [
    "f_sensor_break",
    "f_min_fire_size",
-   "f_product_level",
-   "f_incomplete_year"
+   "f_product_level"
   ]
  },
  {
@@ -55278,7 +56396,7 @@
   "level": "country",
   "period": "2026",
   "indicator": "burned_area_share_land",
-  "value": 0.00041296,
+  "value": 0.000429,
   "unit": "share",
   "source_id": "K1",
   "series_id": "owid_annual_area_burnt_share_land",
@@ -55286,8 +56404,7 @@
   "footnotes": [
    "f_sensor_break",
    "f_min_fire_size",
-   "f_product_level",
-   "f_incomplete_year"
+   "f_product_level"
   ]
  },
  {
@@ -55534,7 +56651,7 @@
   "level": "country",
   "period": "2026",
   "indicator": "burned_area_share_land",
-  "value": 0.00234975,
+  "value": 0.00270088,
   "unit": "share",
   "source_id": "K1",
   "series_id": "owid_annual_area_burnt_share_land",
@@ -55542,8 +56659,7 @@
   "footnotes": [
    "f_sensor_break",
    "f_min_fire_size",
-   "f_product_level",
-   "f_incomplete_year"
+   "f_product_level"
   ]
  },
  {
@@ -55790,7 +56906,7 @@
   "level": "country",
   "period": "2026",
   "indicator": "burned_area_share_land",
-  "value": 0.00152038,
+  "value": 0.00186613,
   "unit": "share",
   "source_id": "K1",
   "series_id": "owid_annual_area_burnt_share_land",
@@ -55798,8 +56914,7 @@
   "footnotes": [
    "f_sensor_break",
    "f_min_fire_size",
-   "f_product_level",
-   "f_incomplete_year"
+   "f_product_level"
   ]
  },
  {
@@ -56046,7 +57161,7 @@
   "level": "country",
   "period": "2026",
   "indicator": "burned_area_share_land",
-  "value": 8.751e-05,
+  "value": 0.00014196,
   "unit": "share",
   "source_id": "K1",
   "series_id": "owid_annual_area_burnt_share_land",
@@ -56054,8 +57169,7 @@
   "footnotes": [
    "f_sensor_break",
    "f_min_fire_size",
-   "f_product_level",
-   "f_incomplete_year"
+   "f_product_level"
   ]
  },
  {
@@ -56302,7 +57416,7 @@
   "level": "country",
   "period": "2026",
   "indicator": "burned_area_share_land",
-  "value": 0.08398585,
+  "value": 0.08477614,
   "unit": "share",
   "source_id": "K1",
   "series_id": "owid_annual_area_burnt_share_land",
@@ -56310,8 +57424,7 @@
   "footnotes": [
    "f_sensor_break",
    "f_min_fire_size",
-   "f_product_level",
-   "f_incomplete_year"
+   "f_product_level"
   ]
  },
  {
@@ -56581,7 +57694,6 @@
    "f_sensor_break",
    "f_min_fire_size",
    "f_product_level",
-   "f_incomplete_year",
    "f_zero_no_detection"
   ]
  },
@@ -56844,7 +57956,6 @@
    "f_sensor_break",
    "f_min_fire_size",
    "f_product_level",
-   "f_incomplete_year",
    "f_zero_no_detection"
   ]
  },
@@ -57092,7 +58203,7 @@
   "level": "country",
   "period": "2026",
   "indicator": "burned_area_share_land",
-  "value": 0.00030907,
+  "value": 0.00030917,
   "unit": "share",
   "source_id": "K1",
   "series_id": "owid_annual_area_burnt_share_land",
@@ -57100,8 +58211,7 @@
   "footnotes": [
    "f_sensor_break",
    "f_min_fire_size",
-   "f_product_level",
-   "f_incomplete_year"
+   "f_product_level"
   ]
  },
  {
@@ -57359,8 +58469,7 @@
   "footnotes": [
    "f_sensor_break",
    "f_min_fire_size",
-   "f_product_level",
-   "f_incomplete_year"
+   "f_product_level"
   ]
  },
  {
@@ -57607,7 +58716,7 @@
   "level": "country",
   "period": "2026",
   "indicator": "burned_area_share_land",
-  "value": 0.11543824,
+  "value": 0.11565819,
   "unit": "share",
   "source_id": "K1",
   "series_id": "owid_annual_area_burnt_share_land",
@@ -57615,8 +58724,7 @@
   "footnotes": [
    "f_sensor_break",
    "f_min_fire_size",
-   "f_product_level",
-   "f_incomplete_year"
+   "f_product_level"
   ]
  },
  {
@@ -57863,7 +58971,7 @@
   "level": "country",
   "period": "2026",
   "indicator": "burned_area_share_land",
-  "value": 0.0022394,
+  "value": 0.00241428,
   "unit": "share",
   "source_id": "K1",
   "series_id": "owid_annual_area_burnt_share_land",
@@ -57871,8 +58979,7 @@
   "footnotes": [
    "f_sensor_break",
    "f_min_fire_size",
-   "f_product_level",
-   "f_incomplete_year"
+   "f_product_level"
   ]
  },
  {
@@ -58127,8 +59234,7 @@
   "footnotes": [
    "f_sensor_break",
    "f_min_fire_size",
-   "f_product_level",
-   "f_incomplete_year"
+   "f_product_level"
   ]
  },
  {
@@ -58375,7 +59481,7 @@
   "level": "country",
   "period": "2026",
   "indicator": "burned_area_share_land",
-  "value": 7.1e-07,
+  "value": 3.95e-06,
   "unit": "share",
   "source_id": "K1",
   "series_id": "owid_annual_area_burnt_share_land",
@@ -58383,8 +59489,7 @@
   "footnotes": [
    "f_sensor_break",
    "f_min_fire_size",
-   "f_product_level",
-   "f_incomplete_year"
+   "f_product_level"
   ]
  },
  {
@@ -58652,7 +59757,6 @@
    "f_sensor_break",
    "f_min_fire_size",
    "f_product_level",
-   "f_incomplete_year",
    "f_zero_no_detection"
   ]
  },
@@ -58923,7 +60027,6 @@
    "f_sensor_break",
    "f_min_fire_size",
    "f_product_level",
-   "f_incomplete_year",
    "f_zero_no_detection"
   ]
  },
@@ -59171,7 +60274,7 @@
   "level": "country",
   "period": "2026",
   "indicator": "burned_area_share_land",
-  "value": 0.00299656,
+  "value": 0.00303577,
   "unit": "share",
   "source_id": "K1",
   "series_id": "owid_annual_area_burnt_share_land",
@@ -59179,8 +60282,7 @@
   "footnotes": [
    "f_sensor_break",
    "f_min_fire_size",
-   "f_product_level",
-   "f_incomplete_year"
+   "f_product_level"
   ]
  },
  {
@@ -59427,7 +60529,7 @@
   "level": "country",
   "period": "2026",
   "indicator": "burned_area_share_land",
-  "value": 0.00163653,
+  "value": 0.0018117,
   "unit": "share",
   "source_id": "K1",
   "series_id": "owid_annual_area_burnt_share_land",
@@ -59435,8 +60537,7 @@
   "footnotes": [
    "f_sensor_break",
    "f_min_fire_size",
-   "f_product_level",
-   "f_incomplete_year"
+   "f_product_level"
   ]
  },
  {
@@ -59691,8 +60792,7 @@
   "footnotes": [
    "f_sensor_break",
    "f_min_fire_size",
-   "f_product_level",
-   "f_incomplete_year"
+   "f_product_level"
   ]
  },
  {
@@ -59962,7 +61062,6 @@
    "f_sensor_break",
    "f_min_fire_size",
    "f_product_level",
-   "f_incomplete_year",
    "f_zero_no_detection"
   ]
  },
@@ -60220,8 +61319,7 @@
   "footnotes": [
    "f_sensor_break",
    "f_min_fire_size",
-   "f_product_level",
-   "f_incomplete_year"
+   "f_product_level"
   ]
  },
  {
@@ -60491,7 +61589,6 @@
    "f_sensor_break",
    "f_min_fire_size",
    "f_product_level",
-   "f_incomplete_year",
    "f_zero_no_detection"
   ]
  },
@@ -60762,7 +61859,6 @@
    "f_sensor_break",
    "f_min_fire_size",
    "f_product_level",
-   "f_incomplete_year",
    "f_zero_no_detection"
   ]
  },
@@ -61010,7 +62106,7 @@
   "level": "country",
   "period": "2026",
   "indicator": "burned_area_share_land",
-  "value": 0.00010486,
+  "value": 0.00014598,
   "unit": "share",
   "source_id": "K1",
   "series_id": "owid_annual_area_burnt_share_land",
@@ -61018,8 +62114,7 @@
   "footnotes": [
    "f_sensor_break",
    "f_min_fire_size",
-   "f_product_level",
-   "f_incomplete_year"
+   "f_product_level"
   ]
  },
  {
@@ -61289,7 +62384,6 @@
    "f_sensor_break",
    "f_min_fire_size",
    "f_product_level",
-   "f_incomplete_year",
    "f_zero_no_detection"
   ]
  },
@@ -61537,7 +62631,7 @@
   "level": "country",
   "period": "2026",
   "indicator": "burned_area_share_land",
-  "value": 0.0005979,
+  "value": 0.00063233,
   "unit": "share",
   "source_id": "K1",
   "series_id": "owid_annual_area_burnt_share_land",
@@ -61545,8 +62639,7 @@
   "footnotes": [
    "f_sensor_break",
    "f_min_fire_size",
-   "f_product_level",
-   "f_incomplete_year"
+   "f_product_level"
   ]
  },
  {
@@ -61793,7 +62886,7 @@
   "level": "country",
   "period": "2026",
   "indicator": "burned_area_share_land",
-  "value": 0.02405081,
+  "value": 0.0443371,
   "unit": "share",
   "source_id": "K1",
   "series_id": "owid_annual_area_burnt_share_land",
@@ -61801,8 +62894,7 @@
   "footnotes": [
    "f_sensor_break",
    "f_min_fire_size",
-   "f_product_level",
-   "f_incomplete_year"
+   "f_product_level"
   ]
  },
  {
@@ -62072,7 +63164,6 @@
    "f_sensor_break",
    "f_min_fire_size",
    "f_product_level",
-   "f_incomplete_year",
    "f_zero_no_detection"
   ]
  },
@@ -62320,7 +63411,7 @@
   "level": "country",
   "period": "2026",
   "indicator": "burned_area_share_land",
-  "value": 0.0068109,
+  "value": 0.00694091,
   "unit": "share",
   "source_id": "K1",
   "series_id": "owid_annual_area_burnt_share_land",
@@ -62328,8 +63419,7 @@
   "footnotes": [
    "f_sensor_break",
    "f_min_fire_size",
-   "f_product_level",
-   "f_incomplete_year"
+   "f_product_level"
   ]
  },
  {
@@ -62599,7 +63689,6 @@
    "f_sensor_break",
    "f_min_fire_size",
    "f_product_level",
-   "f_incomplete_year",
    "f_zero_no_detection"
   ]
  },
@@ -62847,7 +63936,7 @@
   "level": "country",
   "period": "2026",
   "indicator": "burned_area_share_land",
-  "value": 0.00989193,
+  "value": 0.0110115,
   "unit": "share",
   "source_id": "K1",
   "series_id": "owid_annual_area_burnt_share_land",
@@ -62855,8 +63944,7 @@
   "footnotes": [
    "f_sensor_break",
    "f_min_fire_size",
-   "f_product_level",
-   "f_incomplete_year"
+   "f_product_level"
   ]
  },
  {
@@ -63103,7 +64191,7 @@
   "level": "country",
   "period": "2026",
   "indicator": "burned_area_share_land",
-  "value": 0.01190542,
+  "value": 0.01883686,
   "unit": "share",
   "source_id": "K1",
   "series_id": "owid_annual_area_burnt_share_land",
@@ -63111,8 +64199,7 @@
   "footnotes": [
    "f_sensor_break",
    "f_min_fire_size",
-   "f_product_level",
-   "f_incomplete_year"
+   "f_product_level"
   ]
  },
  {
@@ -63381,7 +64468,6 @@
    "f_sensor_break",
    "f_min_fire_size",
    "f_product_level",
-   "f_incomplete_year",
    "f_zero_no_detection"
   ]
  },
@@ -63629,7 +64715,7 @@
   "level": "country",
   "period": "2026",
   "indicator": "burned_area_share_land",
-  "value": 0.06505499,
+  "value": 0.06526729,
   "unit": "share",
   "source_id": "K1",
   "series_id": "owid_annual_area_burnt_share_land",
@@ -63637,8 +64723,7 @@
   "footnotes": [
    "f_sensor_break",
    "f_min_fire_size",
-   "f_product_level",
-   "f_incomplete_year"
+   "f_product_level"
   ]
  },
  {
@@ -63886,7 +64971,7 @@
   "level": "country",
   "period": "2026",
   "indicator": "burned_area_share_land",
-  "value": 0.03244438,
+  "value": 0.03368561,
   "unit": "share",
   "source_id": "K1",
   "series_id": "owid_annual_area_burnt_share_land",
@@ -63894,8 +64979,7 @@
   "footnotes": [
    "f_sensor_break",
    "f_min_fire_size",
-   "f_product_level",
-   "f_incomplete_year"
+   "f_product_level"
   ]
  },
  {
@@ -64142,7 +65226,7 @@
   "level": "country",
   "period": "2026",
   "indicator": "burned_area_share_land",
-  "value": 0.0004117,
+  "value": 0.00101774,
   "unit": "share",
   "source_id": "K1",
   "series_id": "owid_annual_area_burnt_share_land",
@@ -64150,8 +65234,7 @@
   "footnotes": [
    "f_sensor_break",
    "f_min_fire_size",
-   "f_product_level",
-   "f_incomplete_year"
+   "f_product_level"
   ]
  },
  {
@@ -64411,7 +65494,6 @@
    "f_sensor_break",
    "f_min_fire_size",
    "f_product_level",
-   "f_incomplete_year",
    "f_zero_no_detection"
   ]
  },
@@ -64659,7 +65741,7 @@
   "level": "country",
   "period": "2026",
   "indicator": "burned_area_share_land",
-  "value": 0.08731395,
+  "value": 0.11929782,
   "unit": "share",
   "source_id": "K1",
   "series_id": "owid_annual_area_burnt_share_land",
@@ -64667,8 +65749,7 @@
   "footnotes": [
    "f_sensor_break",
    "f_min_fire_size",
-   "f_product_level",
-   "f_incomplete_year"
+   "f_product_level"
   ]
  },
  {
@@ -64915,7 +65996,7 @@
   "level": "country",
   "period": "2026",
   "indicator": "burned_area_share_land",
-  "value": 0.0005169,
+  "value": 0.00066919,
   "unit": "share",
   "source_id": "K1",
   "series_id": "owid_annual_area_burnt_share_land",
@@ -64923,8 +66004,7 @@
   "footnotes": [
    "f_sensor_break",
    "f_min_fire_size",
-   "f_product_level",
-   "f_incomplete_year"
+   "f_product_level"
   ]
  },
  {
@@ -65193,7 +66273,6 @@
    "f_sensor_break",
    "f_min_fire_size",
    "f_product_level",
-   "f_incomplete_year",
    "f_zero_no_detection"
   ]
  },
@@ -65461,7 +66540,6 @@
    "f_sensor_break",
    "f_min_fire_size",
    "f_product_level",
-   "f_incomplete_year",
    "f_zero_no_detection"
   ]
  },
@@ -65712,7 +66790,7 @@
   "level": "country",
   "period": "2026",
   "indicator": "burned_area_share_land",
-  "value": 0.0,
+  "value": 0.00106422,
   "unit": "share",
   "source_id": "K1",
   "series_id": "owid_annual_area_burnt_share_land",
@@ -65720,9 +66798,7 @@
   "footnotes": [
    "f_sensor_break",
    "f_min_fire_size",
-   "f_product_level",
-   "f_incomplete_year",
-   "f_zero_no_detection"
+   "f_product_level"
   ]
  },
  {
@@ -65969,7 +67045,7 @@
   "level": "country",
   "period": "2026",
   "indicator": "burned_area_share_land",
-  "value": 0.01204487,
+  "value": 0.02935404,
   "unit": "share",
   "source_id": "K1",
   "series_id": "owid_annual_area_burnt_share_land",
@@ -65977,8 +67053,7 @@
   "footnotes": [
    "f_sensor_break",
    "f_min_fire_size",
-   "f_product_level",
-   "f_incomplete_year"
+   "f_product_level"
   ]
  },
  {
@@ -66225,7 +67300,7 @@
   "level": "country",
   "period": "2026",
   "indicator": "burned_area_share_land",
-  "value": 0.0017859,
+  "value": 0.00186406,
   "unit": "share",
   "source_id": "K1",
   "series_id": "owid_annual_area_burnt_share_land",
@@ -66233,8 +67308,7 @@
   "footnotes": [
    "f_sensor_break",
    "f_min_fire_size",
-   "f_product_level",
-   "f_incomplete_year"
+   "f_product_level"
   ]
  },
  {
@@ -66492,7 +67566,7 @@
   "level": "country",
   "period": "2026",
   "indicator": "burned_area_share_land",
-  "value": 0.0,
+  "value": 0.00920764,
   "unit": "share",
   "source_id": "K1",
   "series_id": "owid_annual_area_burnt_share_land",
@@ -66500,9 +67574,7 @@
   "footnotes": [
    "f_sensor_break",
    "f_min_fire_size",
-   "f_product_level",
-   "f_incomplete_year",
-   "f_zero_no_detection"
+   "f_product_level"
   ]
  },
  {
@@ -66749,7 +67821,7 @@
   "level": "country",
   "period": "2026",
   "indicator": "burned_area_share_land",
-  "value": 0.00931176,
+  "value": 0.0112914,
   "unit": "share",
   "source_id": "K1",
   "series_id": "owid_annual_area_burnt_share_land",
@@ -66757,8 +67829,7 @@
   "footnotes": [
    "f_sensor_break",
    "f_min_fire_size",
-   "f_product_level",
-   "f_incomplete_year"
+   "f_product_level"
   ]
  },
  {
@@ -67005,7 +68076,7 @@
   "level": "country",
   "period": "2026",
   "indicator": "burned_area_share_land",
-  "value": 0.0027911,
+  "value": 0.00388414,
   "unit": "share",
   "source_id": "K1",
   "series_id": "owid_annual_area_burnt_share_land",
@@ -67013,8 +68084,7 @@
   "footnotes": [
    "f_sensor_break",
    "f_min_fire_size",
-   "f_product_level",
-   "f_incomplete_year"
+   "f_product_level"
   ]
  },
  {
@@ -67261,7 +68331,7 @@
   "level": "country",
   "period": "2026",
   "indicator": "burned_area_share_land",
-  "value": 0.00073408,
+  "value": 0.0016264,
   "unit": "share",
   "source_id": "K1",
   "series_id": "owid_annual_area_burnt_share_land",
@@ -67269,8 +68339,7 @@
   "footnotes": [
    "f_sensor_break",
    "f_min_fire_size",
-   "f_product_level",
-   "f_incomplete_year"
+   "f_product_level"
   ]
  },
  {
@@ -67540,7 +68609,6 @@
    "f_sensor_break",
    "f_min_fire_size",
    "f_product_level",
-   "f_incomplete_year",
    "f_zero_no_detection"
   ]
  },
@@ -67788,7 +68856,7 @@
   "level": "country",
   "period": "2026",
   "indicator": "burned_area_share_land",
-  "value": 0.03101303,
+  "value": 0.04690674,
   "unit": "share",
   "source_id": "K1",
   "series_id": "owid_annual_area_burnt_share_land",
@@ -67796,8 +68864,7 @@
   "footnotes": [
    "f_sensor_break",
    "f_min_fire_size",
-   "f_product_level",
-   "f_incomplete_year"
+   "f_product_level"
   ]
  },
  {
@@ -68044,7 +69111,7 @@
   "level": "country",
   "period": "2026",
   "indicator": "burned_area_share_land",
-  "value": 0.01600158,
+  "value": 0.01620216,
   "unit": "share",
   "source_id": "K1",
   "series_id": "owid_annual_area_burnt_share_land",
@@ -68052,8 +69119,7 @@
   "footnotes": [
    "f_sensor_break",
    "f_min_fire_size",
-   "f_product_level",
-   "f_incomplete_year"
+   "f_product_level"
   ]
  },
  {
@@ -68323,7 +69389,6 @@
    "f_sensor_break",
    "f_min_fire_size",
    "f_product_level",
-   "f_incomplete_year",
    "f_zero_no_detection"
   ]
  },
@@ -68583,8 +69648,7 @@
   "footnotes": [
    "f_sensor_break",
    "f_min_fire_size",
-   "f_product_level",
-   "f_incomplete_year"
+   "f_product_level"
   ]
  },
  {
@@ -68847,7 +69911,6 @@
    "f_sensor_break",
    "f_min_fire_size",
    "f_product_level",
-   "f_incomplete_year",
    "f_zero_no_detection"
   ]
  },
@@ -69106,8 +70169,7 @@
   "footnotes": [
    "f_sensor_break",
    "f_min_fire_size",
-   "f_product_level",
-   "f_incomplete_year"
+   "f_product_level"
   ]
  },
  {
@@ -69362,8 +70424,7 @@
   "footnotes": [
    "f_sensor_break",
    "f_min_fire_size",
-   "f_product_level",
-   "f_incomplete_year"
+   "f_product_level"
   ]
  },
  {
@@ -69610,7 +70671,7 @@
   "level": "country",
   "period": "2026",
   "indicator": "burned_area_share_land",
-  "value": 0.01060354,
+  "value": 0.01089209,
   "unit": "share",
   "source_id": "K1",
   "series_id": "owid_annual_area_burnt_share_land",
@@ -69618,8 +70679,7 @@
   "footnotes": [
    "f_sensor_break",
    "f_min_fire_size",
-   "f_product_level",
-   "f_incomplete_year"
+   "f_product_level"
   ]
  },
  {
@@ -69889,7 +70949,6 @@
    "f_sensor_break",
    "f_min_fire_size",
    "f_product_level",
-   "f_incomplete_year",
    "f_zero_no_detection"
   ]
  },
@@ -70137,7 +71196,7 @@
   "level": "country",
   "period": "2026",
   "indicator": "burned_area_share_land",
-  "value": 0.00064255,
+  "value": 0.00086589,
   "unit": "share",
   "source_id": "K1",
   "series_id": "owid_annual_area_burnt_share_land",
@@ -70145,8 +71204,7 @@
   "footnotes": [
    "f_sensor_break",
    "f_min_fire_size",
-   "f_product_level",
-   "f_incomplete_year"
+   "f_product_level"
   ]
  },
  {
@@ -70403,8 +71461,7 @@
   "footnotes": [
    "f_sensor_break",
    "f_min_fire_size",
-   "f_product_level",
-   "f_incomplete_year"
+   "f_product_level"
   ]
  },
  {
@@ -70651,7 +71708,7 @@
   "level": "country",
   "period": "2026",
   "indicator": "burned_area_share_land",
-  "value": 0.0009294,
+  "value": 0.00126321,
   "unit": "share",
   "source_id": "K1",
   "series_id": "owid_annual_area_burnt_share_land",
@@ -70659,8 +71716,7 @@
   "footnotes": [
    "f_sensor_break",
    "f_min_fire_size",
-   "f_product_level",
-   "f_incomplete_year"
+   "f_product_level"
   ]
  },
  {
@@ -70915,8 +71971,7 @@
   "footnotes": [
    "f_sensor_break",
    "f_min_fire_size",
-   "f_product_level",
-   "f_incomplete_year"
+   "f_product_level"
   ]
  },
  {
@@ -71186,7 +72241,6 @@
    "f_sensor_break",
    "f_min_fire_size",
    "f_product_level",
-   "f_incomplete_year",
    "f_zero_no_detection"
   ]
  },
@@ -71434,7 +72488,7 @@
   "level": "country",
   "period": "2026",
   "indicator": "burned_area_share_land",
-  "value": 0.00165785,
+  "value": 0.00329261,
   "unit": "share",
   "source_id": "K1",
   "series_id": "owid_annual_area_burnt_share_land",
@@ -71442,8 +72496,7 @@
   "footnotes": [
    "f_sensor_break",
    "f_min_fire_size",
-   "f_product_level",
-   "f_incomplete_year"
+   "f_product_level"
   ]
  },
  {
@@ -71690,7 +72743,7 @@
   "level": "country",
   "period": "2026",
   "indicator": "burned_area_share_land",
-  "value": 0.00836655,
+  "value": 0.00860742,
   "unit": "share",
   "source_id": "K1",
   "series_id": "owid_annual_area_burnt_share_land",
@@ -71698,8 +72751,7 @@
   "footnotes": [
    "f_sensor_break",
    "f_min_fire_size",
-   "f_product_level",
-   "f_incomplete_year"
+   "f_product_level"
   ]
  },
  {
@@ -71964,8 +73016,7 @@
   "footnotes": [
    "f_sensor_break",
    "f_min_fire_size",
-   "f_product_level",
-   "f_incomplete_year"
+   "f_product_level"
   ]
  },
  {
@@ -72212,7 +73263,7 @@
   "level": "country",
   "period": "2026",
   "indicator": "burned_area_share_land",
-  "value": 0.0179249,
+  "value": 0.0543392,
   "unit": "share",
   "source_id": "K1",
   "series_id": "owid_annual_area_burnt_share_land",
@@ -72220,8 +73271,7 @@
   "footnotes": [
    "f_sensor_break",
    "f_min_fire_size",
-   "f_product_level",
-   "f_incomplete_year"
+   "f_product_level"
   ]
  },
  {
@@ -72468,7 +73518,7 @@
   "level": "country",
   "period": "2026",
   "indicator": "burned_area_share_land",
-  "value": 0.0001309,
+  "value": 0.00014106,
   "unit": "share",
   "source_id": "K1",
   "series_id": "owid_annual_area_burnt_share_land",
@@ -72476,8 +73526,7 @@
   "footnotes": [
    "f_sensor_break",
    "f_min_fire_size",
-   "f_product_level",
-   "f_incomplete_year"
+   "f_product_level"
   ]
  },
  {
@@ -72733,8 +73782,7 @@
   "footnotes": [
    "f_sensor_break",
    "f_min_fire_size",
-   "f_product_level",
-   "f_incomplete_year"
+   "f_product_level"
   ]
  },
  {
@@ -72981,7 +74029,7 @@
   "level": "country",
   "period": "2026",
   "indicator": "burned_area_share_land",
-  "value": 0.00110507,
+  "value": 0.0011647,
   "unit": "share",
   "source_id": "K1",
   "series_id": "owid_annual_area_burnt_share_land",
@@ -72989,8 +74037,7 @@
   "footnotes": [
    "f_sensor_break",
    "f_min_fire_size",
-   "f_product_level",
-   "f_incomplete_year"
+   "f_product_level"
   ]
  },
  {
@@ -73237,7 +74284,7 @@
   "level": "country",
   "period": "2026",
   "indicator": "burned_area_share_land",
-  "value": 0.0072941,
+  "value": 0.00803975,
   "unit": "share",
   "source_id": "K1",
   "series_id": "owid_annual_area_burnt_share_land",
@@ -73245,8 +74292,7 @@
   "footnotes": [
    "f_sensor_break",
    "f_min_fire_size",
-   "f_product_level",
-   "f_incomplete_year"
+   "f_product_level"
   ]
  },
  {
@@ -73493,7 +74539,7 @@
   "level": "country",
   "period": "2026",
   "indicator": "burned_area_share_land",
-  "value": 0.01585165,
+  "value": 0.02086701,
   "unit": "share",
   "source_id": "K1",
   "series_id": "owid_annual_area_burnt_share_land",
@@ -73501,8 +74547,7 @@
   "footnotes": [
    "f_sensor_break",
    "f_min_fire_size",
-   "f_product_level",
-   "f_incomplete_year"
+   "f_product_level"
   ]
  },
  {
@@ -73758,8 +74803,7 @@
   "footnotes": [
    "f_sensor_break",
    "f_min_fire_size",
-   "f_product_level",
-   "f_incomplete_year"
+   "f_product_level"
   ]
  },
  {
@@ -74029,7 +75073,6 @@
    "f_sensor_break",
    "f_min_fire_size",
    "f_product_level",
-   "f_incomplete_year",
    "f_zero_no_detection"
   ]
  },
@@ -74291,7 +75334,6 @@
    "f_sensor_break",
    "f_min_fire_size",
    "f_product_level",
-   "f_incomplete_year",
    "f_zero_no_detection"
   ]
  },
@@ -74541,7 +75583,7 @@
   "level": "country",
   "period": "2026",
   "indicator": "burned_area_share_land",
-  "value": 0.021143,
+  "value": 0.0220312,
   "unit": "share",
   "source_id": "K1",
   "series_id": "owid_annual_area_burnt_share_land",
@@ -74549,8 +75591,7 @@
   "footnotes": [
    "f_sensor_break",
    "f_min_fire_size",
-   "f_product_level",
-   "f_incomplete_year"
+   "f_product_level"
   ]
  },
  {
@@ -74797,7 +75838,7 @@
   "level": "country",
   "period": "2026",
   "indicator": "burned_area_share_land",
-  "value": 0.00201221,
+  "value": 0.00261037,
   "unit": "share",
   "source_id": "K1",
   "series_id": "owid_annual_area_burnt_share_land",
@@ -74805,8 +75846,7 @@
   "footnotes": [
    "f_sensor_break",
    "f_min_fire_size",
-   "f_product_level",
-   "f_incomplete_year"
+   "f_product_level"
   ]
  },
  {
@@ -75053,7 +76093,7 @@
   "level": "country",
   "period": "2026",
   "indicator": "burned_area_share_land",
-  "value": 0.00447512,
+  "value": 0.00461689,
   "unit": "share",
   "source_id": "K1",
   "series_id": "owid_annual_area_burnt_share_land",
@@ -75061,8 +76101,7 @@
   "footnotes": [
    "f_sensor_break",
    "f_min_fire_size",
-   "f_product_level",
-   "f_incomplete_year"
+   "f_product_level"
   ]
  },
  {
@@ -75317,8 +76356,7 @@
   "footnotes": [
    "f_sensor_break",
    "f_min_fire_size",
-   "f_product_level",
-   "f_incomplete_year"
+   "f_product_level"
   ]
  },
  {
@@ -75565,7 +76603,7 @@
   "level": "country",
   "period": "2026",
   "indicator": "burned_area_share_land",
-  "value": 2.519e-05,
+  "value": 2.603e-05,
   "unit": "share",
   "source_id": "K1",
   "series_id": "owid_annual_area_burnt_share_land",
@@ -75573,8 +76611,7 @@
   "footnotes": [
    "f_sensor_break",
    "f_min_fire_size",
-   "f_product_level",
-   "f_incomplete_year"
+   "f_product_level"
   ]
  },
  {
@@ -75821,7 +76858,7 @@
   "level": "country",
   "period": "2026",
   "indicator": "burned_area_share_land",
-  "value": 0.00648157,
+  "value": 0.01446511,
   "unit": "share",
   "source_id": "K1",
   "series_id": "owid_annual_area_burnt_share_land",
@@ -75829,8 +76866,7 @@
   "footnotes": [
    "f_sensor_break",
    "f_min_fire_size",
-   "f_product_level",
-   "f_incomplete_year"
+   "f_product_level"
   ]
  },
  {
@@ -76077,7 +77113,7 @@
   "level": "country",
   "period": "2026",
   "indicator": "burned_area_share_land",
-  "value": 0.06032378,
+  "value": 0.08038787,
   "unit": "share",
   "source_id": "K1",
   "series_id": "owid_annual_area_burnt_share_land",
@@ -76085,8 +77121,7 @@
   "footnotes": [
    "f_sensor_break",
    "f_min_fire_size",
-   "f_product_level",
-   "f_incomplete_year"
+   "f_product_level"
   ]
  },
  {
@@ -76356,7 +77391,6 @@
    "f_sensor_break",
    "f_min_fire_size",
    "f_product_level",
-   "f_incomplete_year",
    "f_zero_no_detection"
   ]
  },
@@ -76627,7 +77661,6 @@
    "f_sensor_break",
    "f_min_fire_size",
    "f_product_level",
-   "f_incomplete_year",
    "f_zero_no_detection"
   ]
  },
@@ -76898,7 +77931,6 @@
    "f_sensor_break",
    "f_min_fire_size",
    "f_product_level",
-   "f_incomplete_year",
    "f_zero_no_detection"
   ]
  },
@@ -77168,7 +78200,6 @@
    "f_sensor_break",
    "f_min_fire_size",
    "f_product_level",
-   "f_incomplete_year",
    "f_zero_no_detection"
   ]
  },
@@ -77416,7 +78447,7 @@
   "level": "country",
   "period": "2026",
   "indicator": "burned_area_share_land",
-  "value": 0.00013987,
+  "value": 0.00079892,
   "unit": "share",
   "source_id": "K1",
   "series_id": "owid_annual_area_burnt_share_land",
@@ -77424,8 +78455,7 @@
   "footnotes": [
    "f_sensor_break",
    "f_min_fire_size",
-   "f_product_level",
-   "f_incomplete_year"
+   "f_product_level"
   ]
  },
  {
@@ -77672,7 +78702,7 @@
   "level": "country",
   "period": "2026",
   "indicator": "burned_area_share_land",
-  "value": 0.10172694,
+  "value": 0.10194763,
   "unit": "share",
   "source_id": "K1",
   "series_id": "owid_annual_area_burnt_share_land",
@@ -77680,8 +78710,7 @@
   "footnotes": [
    "f_sensor_break",
    "f_min_fire_size",
-   "f_product_level",
-   "f_incomplete_year"
+   "f_product_level"
   ]
  },
  {
@@ -77936,8 +78965,7 @@
   "footnotes": [
    "f_sensor_break",
    "f_min_fire_size",
-   "f_product_level",
-   "f_incomplete_year"
+   "f_product_level"
   ]
  },
  {
@@ -78207,7 +79235,6 @@
    "f_sensor_break",
    "f_min_fire_size",
    "f_product_level",
-   "f_incomplete_year",
    "f_zero_no_detection"
   ]
  },
@@ -78463,8 +79490,7 @@
   "footnotes": [
    "f_sensor_break",
    "f_min_fire_size",
-   "f_product_level",
-   "f_incomplete_year"
+   "f_product_level"
   ]
  },
  {
@@ -78734,7 +79760,6 @@
    "f_sensor_break",
    "f_min_fire_size",
    "f_product_level",
-   "f_incomplete_year",
    "f_zero_no_detection"
   ]
  },
@@ -78982,7 +80007,7 @@
   "level": "country",
   "period": "2026",
   "indicator": "burned_area_share_land",
-  "value": 0.00551797,
+  "value": 0.00829968,
   "unit": "share",
   "source_id": "K1",
   "series_id": "owid_annual_area_burnt_share_land",
@@ -78990,8 +80015,7 @@
   "footnotes": [
    "f_sensor_break",
    "f_min_fire_size",
-   "f_product_level",
-   "f_incomplete_year"
+   "f_product_level"
   ]
  },
  {
@@ -79238,7 +80262,7 @@
   "level": "country",
   "period": "2026",
   "indicator": "burned_area_share_land",
-  "value": 0.1143258,
+  "value": 0.20413463,
   "unit": "share",
   "source_id": "K1",
   "series_id": "owid_annual_area_burnt_share_land",
@@ -79246,8 +80270,7 @@
   "footnotes": [
    "f_sensor_break",
    "f_min_fire_size",
-   "f_product_level",
-   "f_incomplete_year"
+   "f_product_level"
   ]
  },
  {
@@ -79513,7 +80536,6 @@
    "f_sensor_break",
    "f_min_fire_size",
    "f_product_level",
-   "f_incomplete_year",
    "f_zero_no_detection"
   ]
  },
@@ -79761,7 +80783,7 @@
   "level": "country",
   "period": "2026",
   "indicator": "burned_area_share_land",
-  "value": 0.00073296,
+  "value": 0.00586248,
   "unit": "share",
   "source_id": "K1",
   "series_id": "owid_annual_area_burnt_share_land",
@@ -79769,8 +80791,7 @@
   "footnotes": [
    "f_sensor_break",
    "f_min_fire_size",
-   "f_product_level",
-   "f_incomplete_year"
+   "f_product_level"
   ]
  },
  {
@@ -80027,8 +81048,7 @@
   "footnotes": [
    "f_sensor_break",
    "f_min_fire_size",
-   "f_product_level",
-   "f_incomplete_year"
+   "f_product_level"
   ]
  },
  {
@@ -80288,8 +81308,7 @@
   "footnotes": [
    "f_sensor_break",
    "f_min_fire_size",
-   "f_product_level",
-   "f_incomplete_year"
+   "f_product_level"
   ]
  },
  {
@@ -80544,8 +81563,7 @@
   "footnotes": [
    "f_sensor_break",
    "f_min_fire_size",
-   "f_product_level",
-   "f_incomplete_year"
+   "f_product_level"
   ]
  },
  {
@@ -80792,7 +81810,7 @@
   "level": "country",
   "period": "2026",
   "indicator": "burned_area_share_land",
-  "value": 0.01143922,
+  "value": 0.01624125,
   "unit": "share",
   "source_id": "K1",
   "series_id": "owid_annual_area_burnt_share_land",
@@ -80800,8 +81818,7 @@
   "footnotes": [
    "f_sensor_break",
    "f_min_fire_size",
-   "f_product_level",
-   "f_incomplete_year"
+   "f_product_level"
   ]
  },
  {
@@ -81071,7 +82088,6 @@
    "f_sensor_break",
    "f_min_fire_size",
    "f_product_level",
-   "f_incomplete_year",
    "f_zero_no_detection"
   ]
  },
@@ -81342,7 +82358,6 @@
    "f_sensor_break",
    "f_min_fire_size",
    "f_product_level",
-   "f_incomplete_year",
    "f_zero_no_detection"
   ]
  },
@@ -81590,7 +82605,7 @@
   "level": "country",
   "period": "2026",
   "indicator": "burned_area_share_land",
-  "value": 0.00205445,
+  "value": 0.00230812,
   "unit": "share",
   "source_id": "K1",
   "series_id": "owid_annual_area_burnt_share_land",
@@ -81598,8 +82613,7 @@
   "footnotes": [
    "f_sensor_break",
    "f_min_fire_size",
-   "f_product_level",
-   "f_incomplete_year"
+   "f_product_level"
   ]
  },
  {
@@ -81866,7 +82880,6 @@
    "f_sensor_break",
    "f_min_fire_size",
    "f_product_level",
-   "f_incomplete_year",
    "f_zero_no_detection"
   ]
  },
@@ -82114,7 +83127,7 @@
   "level": "country",
   "period": "2026",
   "indicator": "burned_area_share_land",
-  "value": 0.01033311,
+  "value": 0.02122208,
   "unit": "share",
   "source_id": "K1",
   "series_id": "owid_annual_area_burnt_share_land",
@@ -82122,8 +83135,7 @@
   "footnotes": [
    "f_sensor_break",
    "f_min_fire_size",
-   "f_product_level",
-   "f_incomplete_year"
+   "f_product_level"
   ]
  },
  {
@@ -82370,7 +83382,7 @@
   "level": "country",
   "period": "2026",
   "indicator": "burned_area_share_land",
-  "value": 0.03658485,
+  "value": 0.04341689,
   "unit": "share",
   "source_id": "K1",
   "series_id": "owid_annual_area_burnt_share_land",
@@ -82378,8 +83390,7 @@
   "footnotes": [
    "f_sensor_break",
    "f_min_fire_size",
-   "f_product_level",
-   "f_incomplete_year"
+   "f_product_level"
   ]
  },
  {
@@ -82626,7 +83637,7 @@
   "level": "country",
   "period": "2026",
   "indicator": "burned_area_share_land",
-  "value": 0.05173142,
+  "value": 0.05187933,
   "unit": "share",
   "source_id": "K1",
   "series_id": "owid_annual_area_burnt_share_land",
@@ -82634,8 +83645,7 @@
   "footnotes": [
    "f_sensor_break",
    "f_min_fire_size",
-   "f_product_level",
-   "f_incomplete_year"
+   "f_product_level"
   ]
  },
  {
@@ -82882,7 +83892,7 @@
   "level": "country",
   "period": "2026",
   "indicator": "burned_area_share_land",
-  "value": 7.528e-05,
+  "value": 0.00013206,
   "unit": "share",
   "source_id": "K1",
   "series_id": "owid_annual_area_burnt_share_land",
@@ -82890,8 +83900,7 @@
   "footnotes": [
    "f_sensor_break",
    "f_min_fire_size",
-   "f_product_level",
-   "f_incomplete_year"
+   "f_product_level"
   ]
  },
  {
@@ -83161,7 +84170,6 @@
    "f_sensor_break",
    "f_min_fire_size",
    "f_product_level",
-   "f_incomplete_year",
    "f_zero_no_detection"
   ]
  },
@@ -83409,7 +84417,7 @@
   "level": "country",
   "period": "2026",
   "indicator": "burned_area_share_land",
-  "value": 0.00049825,
+  "value": 0.00053506,
   "unit": "share",
   "source_id": "K1",
   "series_id": "owid_annual_area_burnt_share_land",
@@ -83417,8 +84425,7 @@
   "footnotes": [
    "f_sensor_break",
    "f_min_fire_size",
-   "f_product_level",
-   "f_incomplete_year"
+   "f_product_level"
   ]
  },
  {
@@ -83665,7 +84672,7 @@
   "level": "country",
   "period": "2026",
   "indicator": "burned_area_share_land",
-  "value": 0.00590488,
+  "value": 0.01687079,
   "unit": "share",
   "source_id": "K1",
   "series_id": "owid_annual_area_burnt_share_land",
@@ -83673,8 +84680,7 @@
   "footnotes": [
    "f_sensor_break",
    "f_min_fire_size",
-   "f_product_level",
-   "f_incomplete_year"
+   "f_product_level"
   ]
  },
  {
@@ -83944,7 +84950,6 @@
    "f_sensor_break",
    "f_min_fire_size",
    "f_product_level",
-   "f_incomplete_year",
    "f_zero_no_detection"
   ]
  },
@@ -84201,8 +85206,7 @@
   "footnotes": [
    "f_sensor_break",
    "f_min_fire_size",
-   "f_product_level",
-   "f_incomplete_year"
+   "f_product_level"
   ]
  },
  {
@@ -84449,7 +85453,7 @@
   "level": "country",
   "period": "2026",
   "indicator": "burned_area_share_land",
-  "value": 0.00180193,
+  "value": 0.00196381,
   "unit": "share",
   "source_id": "K1",
   "series_id": "owid_annual_area_burnt_share_land",
@@ -84457,8 +85461,7 @@
   "footnotes": [
    "f_sensor_break",
    "f_min_fire_size",
-   "f_product_level",
-   "f_incomplete_year"
+   "f_product_level"
   ]
  },
  {
@@ -84705,7 +85708,7 @@
   "level": "country",
   "period": "2026",
   "indicator": "burned_area_share_land",
-  "value": 0.00141399,
+  "value": 0.00181653,
   "unit": "share",
   "source_id": "K1",
   "series_id": "owid_annual_area_burnt_share_land",
@@ -84713,8 +85716,7 @@
   "footnotes": [
    "f_sensor_break",
    "f_min_fire_size",
-   "f_product_level",
-   "f_incomplete_year"
+   "f_product_level"
   ]
  },
  {
@@ -84984,7 +85986,6 @@
    "f_sensor_break",
    "f_min_fire_size",
    "f_product_level",
-   "f_incomplete_year",
    "f_zero_no_detection"
   ]
  },
@@ -85240,8 +86241,7 @@
   "footnotes": [
    "f_sensor_break",
    "f_min_fire_size",
-   "f_product_level",
-   "f_incomplete_year"
+   "f_product_level"
   ]
  },
  {
@@ -85488,7 +86488,7 @@
   "level": "country",
   "period": "2026",
   "indicator": "burned_area_share_land",
-  "value": 0.02857023,
+  "value": 0.04168066,
   "unit": "share",
   "source_id": "K1",
   "series_id": "owid_annual_area_burnt_share_land",
@@ -85496,8 +86496,7 @@
   "footnotes": [
    "f_sensor_break",
    "f_min_fire_size",
-   "f_product_level",
-   "f_incomplete_year"
+   "f_product_level"
   ]
  },
  {
@@ -85744,7 +86743,7 @@
   "level": "country",
   "period": "2026",
   "indicator": "burned_area_share_land",
-  "value": 0.02660653,
+  "value": 0.02977917,
   "unit": "share",
   "source_id": "K1",
   "series_id": "owid_annual_area_burnt_share_land",
@@ -85752,8 +86751,7 @@
   "footnotes": [
    "f_sensor_break",
    "f_min_fire_size",
-   "f_product_level",
-   "f_incomplete_year"
+   "f_product_level"
   ]
  },
  {
@@ -86000,7 +86998,7 @@
   "level": "country",
   "period": "2026",
   "indicator": "burned_area_share_land",
-  "value": 0.00853617,
+  "value": 0.00880445,
   "unit": "share",
   "source_id": "K1",
   "series_id": "owid_annual_area_burnt_share_land",
@@ -86008,8 +87006,7 @@
   "footnotes": [
    "f_sensor_break",
    "f_min_fire_size",
-   "f_product_level",
-   "f_incomplete_year"
+   "f_product_level"
   ]
  },
  {
@@ -86256,7 +87253,7 @@
   "level": "country",
   "period": "2026",
   "indicator": "burned_area_share_land",
-  "value": 0.00068536,
+  "value": 0.00093057,
   "unit": "share",
   "source_id": "K1",
   "series_id": "owid_annual_area_burnt_share_land",
@@ -86264,8 +87261,7 @@
   "footnotes": [
    "f_sensor_break",
    "f_min_fire_size",
-   "f_product_level",
-   "f_incomplete_year"
+   "f_product_level"
   ]
  },
  {
@@ -86512,7 +87508,7 @@
   "level": "country",
   "period": "2026",
   "indicator": "burned_area_share_land",
-  "value": 0.00346241,
+  "value": 0.00387807,
   "unit": "share",
   "source_id": "K1",
   "series_id": "owid_annual_area_burnt_share_land",
@@ -86520,8 +87516,7 @@
   "footnotes": [
    "f_sensor_break",
    "f_min_fire_size",
-   "f_product_level",
-   "f_incomplete_year"
+   "f_product_level"
   ]
  },
  {
@@ -86768,7 +87763,7 @@
   "level": "country",
   "period": "2026",
   "indicator": "burned_area_share_land",
-  "value": 0.00065692,
+  "value": 0.00070882,
   "unit": "share",
   "source_id": "K1",
   "series_id": "owid_annual_area_burnt_share_land",
@@ -86776,8 +87771,7 @@
   "footnotes": [
    "f_sensor_break",
    "f_min_fire_size",
-   "f_product_level",
-   "f_incomplete_year"
+   "f_product_level"
   ]
  },
  {
@@ -87047,7 +88041,6 @@
    "f_sensor_break",
    "f_min_fire_size",
    "f_product_level",
-   "f_incomplete_year",
    "f_zero_no_detection"
   ]
  },
@@ -87316,7 +88309,6 @@
    "f_sensor_break",
    "f_min_fire_size",
    "f_product_level",
-   "f_incomplete_year",
    "f_zero_no_detection"
   ]
  },
@@ -87564,7 +88556,7 @@
   "level": "country",
   "period": "2026",
   "indicator": "burned_area_share_land",
-  "value": 0.03356621,
+  "value": 0.03721432,
   "unit": "share",
   "source_id": "K1",
   "series_id": "owid_annual_area_burnt_share_land",
@@ -87572,8 +88564,7 @@
   "footnotes": [
    "f_sensor_break",
    "f_min_fire_size",
-   "f_product_level",
-   "f_incomplete_year"
+   "f_product_level"
   ]
  },
  {
@@ -87840,7 +88831,6 @@
    "f_sensor_break",
    "f_min_fire_size",
    "f_product_level",
-   "f_incomplete_year",
    "f_zero_no_detection"
   ]
  },
@@ -88110,7 +89100,6 @@
    "f_sensor_break",
    "f_min_fire_size",
    "f_product_level",
-   "f_incomplete_year",
    "f_zero_no_detection"
   ]
  },
@@ -88358,7 +89347,7 @@
   "level": "country",
   "period": "2026",
   "indicator": "burned_area_share_land",
-  "value": 0.00899833,
+  "value": 0.00972988,
   "unit": "share",
   "source_id": "K1",
   "series_id": "owid_annual_area_burnt_share_land",
@@ -88366,8 +89355,7 @@
   "footnotes": [
    "f_sensor_break",
    "f_min_fire_size",
-   "f_product_level",
-   "f_incomplete_year"
+   "f_product_level"
   ]
  },
  {
@@ -88614,7 +89602,7 @@
   "level": "country",
   "period": "2026",
   "indicator": "burned_area_share_land",
-  "value": 0.01459853,
+  "value": 0.01671217,
   "unit": "share",
   "source_id": "K1",
   "series_id": "owid_annual_area_burnt_share_land",
@@ -88622,8 +89610,7 @@
   "footnotes": [
    "f_sensor_break",
    "f_min_fire_size",
-   "f_product_level",
-   "f_incomplete_year"
+   "f_product_level"
   ]
  },
  {
@@ -88893,7 +89880,6 @@
    "f_sensor_break",
    "f_min_fire_size",
    "f_product_level",
-   "f_incomplete_year",
    "f_zero_no_detection"
   ]
  },
@@ -89164,7 +90150,6 @@
    "f_sensor_break",
    "f_min_fire_size",
    "f_product_level",
-   "f_incomplete_year",
    "f_zero_no_detection"
   ]
  },
@@ -89412,7 +90397,7 @@
   "level": "country",
   "period": "2026",
   "indicator": "burned_area_share_land",
-  "value": 0.00472233,
+  "value": 0.0054511,
   "unit": "share",
   "source_id": "K1",
   "series_id": "owid_annual_area_burnt_share_land",
@@ -89420,8 +90405,7 @@
   "footnotes": [
    "f_sensor_break",
    "f_min_fire_size",
-   "f_product_level",
-   "f_incomplete_year"
+   "f_product_level"
   ]
  },
  {
@@ -89678,8 +90662,7 @@
   "footnotes": [
    "f_sensor_break",
    "f_min_fire_size",
-   "f_product_level",
-   "f_incomplete_year"
+   "f_product_level"
   ]
  },
  {
@@ -89926,7 +90909,7 @@
   "level": "country",
   "period": "2026",
   "indicator": "burned_area_share_land",
-  "value": 0.01126472,
+  "value": 0.01382027,
   "unit": "share",
   "source_id": "K1",
   "series_id": "owid_annual_area_burnt_share_land",
@@ -89934,8 +90917,7 @@
   "footnotes": [
    "f_sensor_break",
    "f_min_fire_size",
-   "f_product_level",
-   "f_incomplete_year"
+   "f_product_level"
   ]
  },
  {
@@ -90182,7 +91164,7 @@
   "level": "country",
   "period": "2026",
   "indicator": "burned_area_share_land",
-  "value": 0.12839234,
+  "value": 0.1446639,
   "unit": "share",
   "source_id": "K1",
   "series_id": "owid_annual_area_burnt_share_land",
@@ -90190,8 +91172,7 @@
   "footnotes": [
    "f_sensor_break",
    "f_min_fire_size",
-   "f_product_level",
-   "f_incomplete_year"
+   "f_product_level"
   ]
  },
  {
@@ -90438,7 +91419,7 @@
   "level": "country",
   "period": "2026",
   "indicator": "burned_area_share_land",
-  "value": 0.01814685,
+  "value": 0.0266522,
   "unit": "share",
   "source_id": "K1",
   "series_id": "owid_annual_area_burnt_share_land",
@@ -90446,8 +91427,7 @@
   "footnotes": [
    "f_sensor_break",
    "f_min_fire_size",
-   "f_product_level",
-   "f_incomplete_year"
+   "f_product_level"
   ]
  }
 ]

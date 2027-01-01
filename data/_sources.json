@@ -19,9 +19,9 @@
       "temporal_resolution": "annual",
       "quality": "measured",
       "unit_source": "hectares",
-      "downloaded_at": "2026-10-01",
-      "source_last_updated": "2026-09-28",
-      "checksum": "02a3e91299139312981967a6ee5967075c065480f2ed51257d47de0d02178e7c",
+      "downloaded_at": "2027-01-01",
+      "source_last_updated": "2026-12-10",
+      "checksum": "c5fde853c28f21ae58fa212819d0db4be03f95f5e1452276ed84028dc8d70516",
       "series": [
         "owid_annual_area_burnt"
       ],
@@ -35,7 +35,7 @@
         "f_sensor_break",
         "f_min_fire_size"
       ],
-      "notes": "Area burnt by wildfires in hectares. The 2026 data is incomplete and was last updated 28 September 2026."
+      "notes": "Area burnt by wildfires in hectares. The 2026 data is incomplete and was last updated 10 December 2026."
     },
     "K2": {
       "source_id": "K2",
@@ -69,11 +69,11 @@
       ],
       "notes": "Brukes til å kryssjekke K1, som er Our World in Datas bearbeiding av det samme grunnlaget. Avviksrapporten er et arbeidsverktøy og publiseres ikke. Ukesserien er hentet per land og summert til verdensdel og verden — kilden svarer ikke på sone i ukesendepunktet. Fullstendige år hentes ikke på nytt.",
       "weekly": {
-        "downloaded_at": "2026-10-01",
-        "checksum": "ea8453f34f8176f4a061167125bd091c3d02d9c33d3280523933291de117884c",
+        "downloaded_at": "2027-01-01",
+        "checksum": "1353ec4bf68a80e906963e608b25a1eb8fce02685e78e5c5da4ce2d2bec0ba94",
         "requests": 256,
         "years_fetched": [
-          2026
+          2027
         ],
         "years_cached": [
           2012,
@@ -89,7 +89,8 @@
           2022,
           2023,
           2024,
-          2025
+          2025,
+          2026
         ],
         "countries": 256,
         "zones": {
@@ -119,7 +120,7 @@
       "temporal_resolution": "annual",
       "quality": "reported",
       "unit_source": "hectares",
-      "downloaded_at": "2026-10-01",
+      "downloaded_at": "2027-01-01",
       "source_last_updated": "2024",
       "checksum": "bbc05c239e5d471700c2d440800c9c41318aaf74eaae7db82445557ab6c05a06",
       "series": [
@@ -151,12 +152,12 @@
       "requires_agreement": false,
       "geography": "Europa, Midtøsten og Nord-Afrika",
       "coverage_start": "2006",
-      "coverage_end": "2026",
+      "coverage_end": "2027",
       "temporal_resolution": "annual",
       "quality": "measured",
       "unit_source": "hectares",
-      "downloaded_at": "2026-10-01",
-      "checksum": "b9c3829537cc5ef12daa15112ee510ada9f503fe5b33408cd8a926c903d7e732",
+      "downloaded_at": "2027-01-01",
+      "checksum": "ca3d01b2e0b33ad0b4e59202b4b374c20ce69ef62d1b9eaf812d30b9c480ce04",
       "series": [
         "effis_rda_annual_burned_area"
       ],
@@ -190,8 +191,8 @@
       "temporal_resolution": "annual",
       "quality": "reported",
       "unit_source": "acres",
-      "downloaded_at": "2026-10-01",
-      "checksum": "7e214fb6117de02e8bf3d6dfc6d802a77c467df6a9de454b55e26ef7aea6a771",
+      "downloaded_at": "2027-01-01",
+      "checksum": "ba13b24fe495d7e5c22b67a9ce1d44b5b918e5efdf2dfdf7b76d74a04d84a79e",
       "series": [
         "nifc_annual_burned_area",
         "nifc_annual_fire_count"
@@ -224,7 +225,7 @@
       "temporal_resolution": "",
       "quality": "",
       "unit_source": "",
-      "downloaded_at": "2026-10-01",
+      "downloaded_at": "2027-01-01",
       "source_last_updated": null,
       "checksum": "45bebe2aaf8bf42b9daf4428594925bcb11eabd32fe9dc6e0acf681438053eb5",
       "series": [],
@@ -237,7 +238,7 @@
       "name": "CNFDB / NBAC — Canadian National Fire Database og National Burned Area Composite",
       "publisher": "Natural Resources Canada, Canadian Forest Service",
       "url": "https://cwfis.cfs.nrcan.gc.ca/ha/nfdb",
-      "download_url": "https://cwfis.cfs.nrcan.gc.ca/downloads/nbac/NBAC_summarystats_1972_to_2025_20260513.xlsx",
+      "download_url": "https://cwfis.cfs.nrcan.gc.ca/downloads/nbac/NBAC_summarystats_1972_to_2026_20261027.xlsx",
       "fire_count_download_url": "https://cwfis.cfs.nrcan.gc.ca/downloads/nfdb/fire_pnt/current_version/NFDB_point_stats.xlsx",
       "license": "Krever aksept av sluttbrukeravtale. Avtalen er akseptert.",
       "license_url": "https://cwfis.cfs.nrcan.gc.ca/downloads/nbac/NBAC_EULA.pdf",
@@ -246,13 +247,13 @@
       "agreement_accepted": true,
       "geography": "Canada",
       "coverage_start": "1959",
-      "coverage_end": "2025",
+      "coverage_end": "2026",
       "temporal_resolution": "annual",
       "quality": "reported",
       "unit_source": "hectares",
-      "downloaded_at": "2026-10-01",
-      "source_last_updated": "2026-05-13",
-      "checksum": "9248134616e43740a596fce592e7ac72e0bd41334de831f4712a3f37cc2bcefc",
+      "downloaded_at": "2027-01-01",
+      "source_last_updated": "2026-10-27",
+      "checksum": "b3042bacdaf8f4591469bb5d8c5303a750b99d5fcfd4d399011b21c51769034e",
       "fire_count_checksum": "aca57f774056a316118d8476c35f383301cba5206c45996072626742d5de60ef",
       "series": [
         "nbac_annual_burned_area",
